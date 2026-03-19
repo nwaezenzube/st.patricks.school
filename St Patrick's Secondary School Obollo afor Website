@@ -1,0 +1,4616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School | Obollo-Afor, Enugu</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.7;
+      color: #333;
+      background-color: #f8f9fa;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(to right, #003366, #004080);
+      color: white;
+      padding: 1.2rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+    }
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo h1 {
+      font-size: 2rem;
+      margin: 0;
+    }
+    .logo small {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 2.2rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #ffd700; /* Gold hover */
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+                  url('https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campus') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 140px 20px;
+    }
+    .hero h2 {
+      font-size: 3.8rem;
+      margin-bottom: 1rem;
+    }
+    .hero .motto {
+      font-size: 1.6rem;
+      font-style: italic;
+      margin-bottom: 2rem;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 800px;
+      margin: 0 auto 2.5rem;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #ffd700;
+      color: #003366;
+      padding: 14px 36px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 10px;
+      transition: all 0.3s ease;
+    }
+    .btn:hover {
+      background-color: #ffeb3b;
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #ffd700;
+      color: #ffd700;
+    }
+    .btn-outline:hover {
+      background: #ffd700;
+      color: #003366;
+    }
+
+    /* Main Sections */
+    section {
+      padding: 90px 5%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h3 {
+      text-align: center;
+      font-size: 2.8rem;
+      color: #003366;
+      margin-bottom: 2.5rem;
+    }
+
+    .intro-text {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto 4rem;
+      font-size: 1.25rem;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2.5rem;
+    }
+    .feature-card {
+      background: white;
+      border-radius: 12px;
+      padding: 2.5rem;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-12px);
+    }
+    .feature-card h4 {
+      color: #003366;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 3rem 5%;
+    }
+    footer a {
+      color: #ffd700;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .header-container {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      nav ul {
+        flex-direction: column;
+        gap: 1.2rem;
+      }
+      .hero h2 {
+        font-size: 2.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>St. Patrick's Sec. School</h1>
+        <small>Obollo-Afor, Enugu State</small>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to St. Patrick's Secondary School</h2>
+    <div class="motto">Scientia, Sanctitas, Bona Vita</div>
+    <p>Knowledge • Holiness • Good Life<br/>
+    A Catholic beacon of excellence since 1999 — shaping disciplined, God-fearing leaders in Obollo-Afor and beyond.</p>
+    
+    <a href="about.html" class="btn">Discover Our Story</a>
+    <a href="#" class="btn btn-outline">Apply Now</a>
+  </section>
+
+  <section>
+    <h3>Why Choose St. Patrick's?</h3>
+    <p class="intro-text">
+      Founded in 1999 by the Catholic Diocese of Nsukka, we are committed to holistic education — blending top academics, strong moral values, and modern digital learning in a serene, faith-filled environment.
+    </p>
+
+    <div class="features">
+      <div class="feature-card">
+        <h4>Academic Excellence</h4>
+        <p>Outstanding results in BECE, WAEC & NECO. We prepare students for university and life success.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Moral & Spiritual Formation</h4>
+        <p>Rooted in Catholic values, we nurture character, discipline, and holiness every day.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Modern Facilities</h4>
+        <p>Smart classrooms, e-learning portal, and a focus on digital skills for the 21st century.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 St. Patrick's Secondary School, Obollo-Afor. All rights reserved.</p>
+    <p>Obollo-Afor, Udenu LGA, Enugu State, Nigeria • +234 (0) 808 192 0333</p>
+    <p><a href="https://www.stpatricksecschobolloafor.org/" target="_blank">Official School Portal</a></p>
+  </footer>
+
+</body>
+</html>Geneva003366, #004080Verdana003366, #004080https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campus0033661999Obollo2026Udenu LGA, Enugu State, Nigeria+2349138138820 192https://www.stpatricksecschobol loafor.org/09138138820
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School | Obollo-Afor, Enugu</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    .logo small { font-size:0.9rem; opacity:0.9; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover { color:#ffd700; }
+    .hero { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campus') center/cover; color:white; text-align:center; padding:140px 20px; }
+    .hero h2 { font-size:3.8rem; margin-bottom:1rem; }
+    .hero .motto { font-size:1.6rem; font-style:italic; margin-bottom:2rem; }
+    .hero p { font-size:1.3rem; max-width:800px; margin:0 auto 2.5rem; }
+    .btn { display:inline-block; background:#ffd700; color:#003366; padding:14px 36px; border-radius:50px; text-decoration:none; font-weight:bold; margin:10px; transition:all 0.3s ease; }
+    .btn:hover { background:#ffeb3b; transform:translateY(-4px); box-shadow:0 10px 20px rgba(0,0,0,0.2); }
+    .btn-outline { background:transparent; border:2px solid #ffd700; color:#ffd700; }
+    .btn-outline:hover { background:#ffd700; color:#003366; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h3 { text-align:center; font-size:2.8rem; color:#003366; margin-bottom:2.5rem; }
+    .intro-text { text-align:center; max-width:900px; margin:0 auto 4rem; font-size:1.25rem; }
+    .features { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:2.5rem; }
+    .feature-card { background:white; border-radius:12px; padding:2.5rem; text-align:center; box-shadow:0 6px 18px rgba(0,0,0,0.08); transition:transform 0.3s ease; }
+    .feature-card:hover { transform:translateY(-12px); }
+    .feature-card h4 { color:#003366; margin-bottom:1rem; font-size:1.5rem; }
+
+    /* Gallery Section */
+    .gallery-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem; }
+    .gallery-item { overflow:hidden; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); transition:transform 0.3s; }
+    .gallery-item:hover { transform:scale(1.05); }
+    .gallery-item img { width:100%; height:220px; object-fit:cover; display:block; }
+
+    /* News Section */
+    .news-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:2rem; }
+    .news-card { background:white; border-radius:12px; overflow:hidden; box-shadow:0 6px 18px rgba(0,0,0,0.08); transition:transform 0.3s; }
+    .news-card:hover { transform:translateY(-8px); }
+    .news-card img { width:100%; height:180px; object-fit:cover; }
+    .news-content { padding:1.5rem; }
+    .news-content h4 { color:#003366; margin-bottom:0.8rem; }
+    .news-content .date { font-size:0.9rem; color:#777; margin-bottom:0.8rem; }
+
+    footer { background:#003366; color:white; text-align:center; padding:3rem 5%; }
+    footer a { color:#ffd700; text-decoration:none; }
+
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+      .hero h2 { font-size:2.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>St. Patrick's Sec. School</h1>
+        <small>Obollo-Afor, Enugu State</small>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li> <!-- New link -->
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to St. Patrick's Secondary School</h2>
+    <div class="motto">Scientia, Sanctitas, Bona Vita</div>
+    <p>Knowledge • Holiness • Good Life<br/>
+    A Catholic beacon of excellence since 1999 — shaping disciplined, God-fearing leaders in Obollo-Afor and beyond.</p>
+    <a href="about.html" class="btn">Discover Our Story</a>
+    <a href="#" class="btn btn-outline">Apply Now</a>
+  </section>
+
+  <section>
+    <h3>Why Choose St. Patrick's?</h3>
+    <p class="intro-text">
+      Founded in 1999 by the Catholic Diocese of Nsukka, we are committed to holistic education — blending top academics, strong moral values, and modern digital learning in a serene, faith-filled environment.
+    </p>
+    <div class="features">
+      <div class="feature-card">
+        <h4>Academic Excellence</h4>
+        <p>Outstanding results in BECE, WAEC & NECO. We prepare students for university and life success.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Moral & Spiritual Formation</h4>
+        <p>Rooted in Catholic values, we nurture character, discipline, and holiness every day.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Modern Facilities</h4>
+        <p>Smart classrooms, e-learning portal, and a focus on digital skills for the 21st century.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- New: Gallery Section -->
+  <section id="gallery">
+    <h3>School Gallery</h3>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=School+Assembly" alt="School Assembly">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=Students+in+Class" alt="Students in Class">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=Science+Lab" alt="Science Lab">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=Cultural+Dance" alt="Cultural Dance">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=Graduation+Day" alt="Graduation">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=CBT+Centre+Project" alt="CBT Centre">
+      </div>
+    </div>
+  </section>
+
+  <!-- New: News & Events Section -->
+  <section id="news">
+    <h3>News & Events</h3>
+    <div class="news-grid">
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/003366/ffffff?text=Silver+Jubilee+2025" alt="Silver Jubilee">
+        <div class="news-content">
+          <h4>Silver Jubilee Celebration</h4>
+          <p class="date">December 1, 2025</p>
+          <p>St. Patrick's marked 25 years of excellence with a thanksgiving Mass and blessings of new computers. Bishop called students to be agents of integrity.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/004080/ffffff?text=CBT+Centre+Update" alt="CBT Centre">
+        <div class="news-content">
+          <h4>CBT Centre Project Progress</h4>
+          <p class="date">Ongoing - 2025/2026</p>
+          <p>First phase complete: 80 desk spaces ready. We welcome donations of computers to support digital exams and learning.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/003366/ffffff?text=Admissions+Open" alt="Admissions">
+        <div class="news-content">
+          <h4>Admissions Open for 2024/2025</h4>
+          <p class="date">Current Session</p>
+          <p>Secure a spot in our faith-based, disciplined environment. Contact us today!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 St. Patrick's Secondary School, Obollo-Afor. All rights reserved.</p>
+    <p>Obollo-Afor, Udenu LGA, Enugu State, Nigeria • +234 (0) 808 192 0333</p>
+    <p><a href="https://www.stpatricksecschobolloafor.org/" target="_blank">Official School Portal</a></p>
+  </footer>
+
+</body>
+https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campushttps://via.placeholder.com/400x300/004080/ffffff?text=Students+in+Classhttps://via.placeholder.com/400x300/003366/ffffff?text=School+Assemblyhttps://via.placeholder.com/400x300/003366/ffffff?text=Science+Labhttps://via.placeholder.com/400x300/004080/ffffff?text=Cultural+Dancehttps://via.placeholder.com/400x300/003366/ffffff?text=Graduation+Dayhttps://via.placeholder.com/400x300/004080/ffffff?text=CBT+Centre+Projecthttps://via.placeholder.com/500x300/003366/ffffff?text=Silver+Jubilee+2025December 1, 2025https://via.placeholder.com/500x300/004080/ffffff?text=CBT+Centre+Update25https://via.placeholder.com/500x300/003366/ffffff?text=Admissions+OpenUdenu LGA, Enugu State, Nigeriahttps://www.stpatricksecschobolloafor.org/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School | Obollo-Afor, Enugu</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    .logo small { font-size:0.9rem; opacity:0.9; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover { color:#ffd700; }
+    .hero { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campus') center/cover; color:white; text-align:center; padding:140px 20px; }
+    .hero h2 { font-size:3.8rem; margin-bottom:1rem; }
+    .hero .motto { font-size:1.6rem; font-style:italic; margin-bottom:2rem; }
+    .hero p { font-size:1.3rem; max-width:800px; margin:0 auto 2.5rem; }
+    .btn { display:inline-block; background:#ffd700; color:#003366; padding:14px 36px; border-radius:50px; text-decoration:none; font-weight:bold; margin:10px; transition:all 0.3s ease; }
+    .btn:hover { background:#ffeb3b; transform:translateY(-4px); box-shadow:0 10px 20px rgba(0,0,0,0.2); }
+    .btn-outline { background:transparent; border:2px solid #ffd700; color:#ffd700; }
+    .btn-outline:hover { background:#ffd700; color:#003366; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h3 { text-align:center; font-size:2.8rem; color:#003366; margin-bottom:2.5rem; }
+    .intro-text { text-align:center; max-width:900px; margin:0 auto 4rem; font-size:1.25rem; }
+    .features { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:2.5rem; }
+    .feature-card { background:white; border-radius:12px; padding:2.5rem; text-align:center; box-shadow:0 6px 18px rgba(0,0,0,0.08); transition:transform 0.3s ease; }
+    .feature-card:hover { transform:translateY(-12px); }
+    .feature-card h4 { color:#003366; margin-bottom:1rem; font-size:1.5rem; }
+    .gallery-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem; }
+    .gallery-item { overflow:hidden; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); transition:transform 0.3s; }
+    .gallery-item:hover { transform:scale(1.05); }
+    .gallery-item img { width:100%; height:220px; object-fit:cover; display:block; }
+    .news-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:2rem; }
+    .news-card { background:white; border-radius:12px; overflow:hidden; box-shadow:0 6px 18px rgba(0,0,0,0.08); transition:transform 0.3s; }
+    .news-card:hover { transform:translateY(-8px); }
+    .news-card img { width:100%; height:180px; object-fit:cover; }
+    .news-content { padding:1.5rem; }
+    .news-content h4 { color:#003366; margin-bottom:0.8rem; }
+    .news-content .date { font-size:0.9rem; color:#777; margin-bottom:0.8rem; }
+    footer { background:#003366; color:white; text-align:center; padding:3rem 5%; }
+    footer a { color:#ffd700; text-decoration:none; }
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+      .hero h2 { font-size:2.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>St. Patrick's Sec. School</h1>
+        <small>Obollo-Afor, Enugu State</small>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to St. Patrick's Secondary School</h2>
+    <div class="motto">Scientia, Sanctitas, Bona Vita</div>
+    <p>Knowledge • Holiness • Good Life<br/>
+    A Catholic beacon of excellence since 1999 — shaping disciplined, God-fearing leaders in Obollo-Afor and beyond.</p>
+    <a href="about.html" class="btn">Discover Our Story</a>
+    <a href="#" class="btn btn-outline">Apply Now</a>
+  </section>
+
+  <section>
+    <h3>Why Choose St. Patrick's?</h3>
+    <p class="intro-text">
+      Founded in 1999 by the Catholic Diocese of Nsukka, we are committed to holistic education — blending top academics, strong moral values, and modern digital learning in a serene, faith-filled environment.
+    </p>
+    <div class="features">
+      <div class="feature-card">
+        <h4>Academic Excellence</h4>
+        <p>Outstanding results in BECE, WAEC & NECO. We prepare students for university and life success.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Moral & Spiritual Formation</h4>
+        <p>Rooted in Catholic values, we nurture character, discipline, and holiness every day.</p>
+      </div>
+     <div class="feature-card">
+        <h4>Modern Facilities</h4>
+        <p>Smart classrooms, e-learning portal, and a focus on digital skills for the 21st century.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h3>School Gallery</h3>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=School+Assembly" alt="School Assembly">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=Students+in+Class" alt="Students in Class">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=Science+Lab" alt="Science Lab">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=Cultural+Dance" alt="Cultural Dance">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=Graduation+Day" alt="Graduation">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=CBT+Centre+Project" alt="CBT Centre">
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <h3>News & Events</h3>
+    <div class="news-grid">
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/003366/ffffff?text=Silver+Jubilee+2025" alt="Silver Jubilee">
+        <div class="news-content">
+          <h4>Silver Jubilee Celebration</h4>
+          <p class="date">December 1, 2025</p>
+          <p>St. Patrick's marked 25 years of excellence with a thanksgiving Mass and blessings of new computers. Bishop called students to be agents of integrity.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/004080/ffffff?text=CBT+Centre+Update" alt="CBT Centre">
+        <div class="news-content">
+          <h4>CBT Centre Project Progress</h4>
+          <p class="date">Ongoing - 2025/2026</p>
+          <p>First phase complete: 80 desk spaces ready. We welcome donations of computers to support digital exams and learning.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/003366/ffffff?text=Admissions+Open" alt="Admissions">
+        <div class="news-content">
+          <h4>Admissions Open for 2024/2025</h4>
+          <p class="date">Current Session</p>
+          <p>Secure a spot in our faith-based, disciplined environment. Contact us today!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 St. Patrick's Secondary School, Obollo-Afor. All rights reserved.</p>
+    <p>Obollo-Afor, Udenu LGA, Enugu State, Nigeria • +234 9138138820</p>
+    <p><a href="https://www.stpatricksecschobolloafor.org/" target="_blank">Official School Portal</a></p>
+  </footer>
+
+</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title></title>
+  <style>
+    * { margin:0; ; box-sizing:border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    .logo small { font-size:0.9rem; opacity:0.9; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover { color:#ffd700; }
+    .hero { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campus') <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admissions - St. Patrick's Secondary School</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI', sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover, nav a.active { color:#ffd700; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h2 { text-align:center; font-size:3rem; color:#003366; margin-bottom:2rem; }
+    .content { max-width:900px; margin:0 auto; font-size:1.2rem; }
+    .content p { margin-bottom:1.5rem; }
+    .steps { margin:2rem 0; }
+    .step { margin-bottom:2rem; padding:1.5rem; background:white; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .step h3 { color:#004080; margin-bottom:1rem; }
+    .btn { display:inline-block; background:#ffd700; color:#003366; padding:14px 36px; border-radius:50px; text-decoration:none; font-weight:bold; margin:2rem auto; display:block; text-align:center; max-width:300px; transition:all 0.3s ease; }
+    .btn:hover { background:#ffeb3b; transform:translateY(-4px); box-shadow:0 10px 20px rgba(0,0,0,0.2); }
+    footer { background:#003366; color:white; text-align:center; padding:2rem 5%; }
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1></h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="admissions.html" class="active">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Admissions</h2>
+    
+    <div class="content">
+      <p>At St. Patrick's Secondary School, we welcome applications from motivated students seeking a faith-based, disciplined education. Admissions are open for JS1 (Junior Secondary) and transfers into higher classes, subject to availability.</p>
+      
+      <h3>Admission Requirements</h3>
+      <ul style="padding-left:2rem; margin:1.5rem 0;">
+        <li>Completed application form</li>
+        <li>Birth certificate or age declaration</li>
+        <li>Previous school report cards/transcripts</li>
+        <li>Passport photographs</li>
+        <li>Medical fitness certificate</li>
+        <li>Entrance examination pass (for JS1 applicants)</li>
+      </ul>
+      
+      <div class="steps">
+        <h3>Admission Process</h3>
+        <div class="step">
+          <h3>Step 1: Obtain Form</h3>
+          <p>Purchase the admission form from the school office or download from our portal (non-refundable).</p>
+        </div>
+        <div class="step">
+          <h3>Step 2: Submit Documents</h3>
+          <p>Submit completed form and required documents to the admissions office.</p>
+        </div>
+        <div class="step">
+          <h3>Step 3: Entrance Exam</h3>
+          <p>Sit for the entrance examination (Maths, English, General Knowledge). Dates: Announced annually.</p>
+        </div>
+        <div class="step">
+          <h3>Step 4: Interview & Acceptance</h3>
+          <p>Successful candidates attend an oral interview. Offers sent via email/SMS. Pay acceptance fee to secure spot.</p>
+        </div>
+      </div>
+      
+      <p>Deadlines: Applications close for September intake. Limited spots available.</p>
+      
+      <a href="login.html" class="btn">Apply Online via Portal</a>
+    </div>
+  </section>
+
+  <footer>
+    <p></p>
+  </footer>
+
+</body>
+</html>a.active
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - St. Patrick's Secondary School</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI', sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover, nav a.active { color:#ffd700; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h2 { text-align:center; font-size:3rem; color:#003366; margin-bottom:2rem; }
+    .content { max-width:900px; margin:0 auto; font-size:1.2rem; }
+    .content p { margin-bottom:1.5rem; }
+    .contact-info { margin:2rem 0; padding:1.5rem; background:white; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .contact-info h3 { color:#004080; margin-bottom:1rem; }
+    form { margin-top:3rem; }
+    .form-group { margin-bottom:1.8rem; }
+    label { display:block; margin-bottom:0.6rem; font-weight:500; color:#003366; }
+    input, textarea { width:100%; padding:14px; border:1px solid #ccc; border-radius:8px; font-size:1rem; transition:border 0.3s; }
+    input:focus, textarea:focus { border-color:#004080; outline:none; box-shadow:0 0 0 3px rgba(0,51,102,0.1); }
+    .btn-submit { width:100%; background:#ffd700; color:#003366; border:none; padding:15px; border-radius:50px; font-weight:bold; font-size:1.1rem; cursor:pointer; transition:all 0.3s; }
+    .btn-submit:hover { background:#ffeb3b; transform:translateY(-3px); }
+    footer { background:#003366; color:white; text-align:center; padding:2rem 5%; }
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1></h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Contact Us</h2>
+    
+    <div class="content">
+      <p>Get in touch for inquiries, admissions, or any other information.</p>
+      
+      <div class="contact-info">
+        <h3>Main Contact</h3>
+        <p>Rev. Obinna Eric Uroko (Admin): 09138138820</p>
+        <p>Email: kingsonmarvel54@gmail.com</p>
+      </div>
+      
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" required placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="Your email">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="6" required placeholder="Your message"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p></p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      if (form.checkValidity()) {
+        alert('Message sent! (Demo - connect to real backend later)');
+      }
+    });
+  </script>
+
+</body>
+</html>09138138820</p>kingsonmarvel54@gmail.com 
+.story h3 {
+  font-size: 1.6rem;
+  color: #003366;
+  margin-bottom: 1.2rem;
+}.story p {
+  font-style: italic;
+  color: #444;
+  line-height: 1.8;
+}```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - St. Patrick's Secondary School</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI', sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; }
+    nav a:hover { color:#ffd700; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h2 { text-align:center; font-size:3rem; color:#003366; margin-bottom:2rem; }
+    .content { max-width:900px; margin:0 auto; font-size:1.2rem; }
+    .content p { margin-bottom:1.5rem; }
+    .motto { font-size:1.8rem; font-style:italic; color:#004080; text-align:center; margin:2rem 0; }
+    .story { margin:3rem 0; padding:2rem; background:white; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); font-style:italic; }
+    footer { background:#003366; color:white; text-align:center; padding:2rem 5%; }
+    @media (max-width:768px) {
+      nav ul { flex-direction:column; gap:1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>St. Patrick's Sec. School</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>About Our School</h2>
+    <div class="motto">Scientia, Sanctitas, Bona Vita<br/>Knowledge • Holiness • Good Life</div>
+    
+    <div class="content">
+      <p>St. Patrick's Secondary School is a pioneer Catholic institution established in 1999 under the Diocese of Nsukka. We are dedicated to academic excellence, moral discipline, and holistic student development.</p>
+      
+      <div class="story">
+        <h3>Our Journey: A True Tale of Resilience</h3>
+        <p>In the heart of a bustling town, St. Patrick's began as a small dream in 1999, with just a handful of classrooms and eager minds. It has not been easy for St. Patrick's—storms of financial struggles, teacher shortages, and rapid changes in education tested its foundations. Yet, through unwavering faith and community support, 25 years of building have passed. From modest beginnings, we've grown labs, libraries, and digital classrooms. Now, as we celebrate this milestone, St. Patrick's is heading towards its peak: a beacon of innovation with smart tech, global partnerships, and students who lead with knowledge and holiness. The future shines bright, promising even greater heights!</p>
+      </div>
+      
+      <p>Guided by our motto, we focus on:</p>
+      <ul style="padding-left:2rem; margin:1.5rem 0; font-size:1.2rem;">
+        <li>Academic excellence</li>
+        <li>Moral and spiritual formation</li>
+        <li>Discipline and character building</li>
+        <li>Modern digital learning</li>
+      </ul>
+      
+      <p>Join us in this legacy of shaping futures.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; St. Patrick's Secondary School</p>
+  </footer>
+
+</body>
+</html>
+```<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - St. Patrick's Secondary School</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI', sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover, nav a.active { color:#ffd700; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h2 { text-align:center; font-size:3rem; color:#003366; margin-bottom:2rem; }
+    .content { max-width:900px; margin:0 auto; font-size:1.2rem; }
+    .content p { margin-bottom:1.5rem; }
+    .contact-info { margin:2rem 0; padding:1.5rem; background:white; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .contact-info h3 { color:#004080; margin-bottom:1rem; }
+    form { margin-top:3rem; }
+    .form-group { margin-bottom:1.8rem; }
+    label { display:block; margin-bottom:0.6rem; font-weight:500; color:#003366; }
+    input, textarea { width:100%; padding:14px; border:1px solid #ccc; border-radius:8px; font-size:1rem; transition:border 0.3s; }
+    input:focus, textarea:focus { border-color:#004080; outline:none; box-shadow:0 0 0 3px rgba(0,51,102,0.1); }
+    .btn-submit { width:100%; background:#ffd700; color:#003366; border:none; padding:15px; border-radius:50px; font-weight:bold; font-size:1.1rem; cursor:pointer; transition:all 0.3s; }
+    .btn-submit:hover { background:#ffeb3b; transform:translateY(-3px); }
+    footer { background:#003366; color:white; text-align:center; padding:2rem 5%; }
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>St. Patrick's Sec. School</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Contact Us</h2>
+    
+    <div class="content">
+      <p>Get in touch for inquiries, admissions, or any other information.</p>
+      
+      <div class="contact-info">
+        <h3>Main Contact</h3>
+        <p>Rev. Obinna Eric Uroko (Admin): 09138138820</p>
+        <p>Email: info@stpatricksecschobolloafor.org</p>
+      </div>
+      
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" required placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="Your email">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="6" required placeholder="Your message"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; St. Patrick's Secondary School</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      if (form.checkValidity()) {
+        alert('Message sent! (Demo - connect to real backend later)');
+      }
+    });
+  </script>
+
+</body>
+</html>09138138820</p><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - St. Patrick's Secondary School</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI', sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover, nav a.active { color:#ffd700; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h2 { text-align:center; font-size:3rem; color:#003366; margin-bottom:2rem; }
+    .content { max-width:900px; margin:0 auto; font-size:1.2rem; }
+    .content p { margin-bottom:1.5rem; }
+    .contact-info { margin:2rem 0; padding:1.5rem; background:white; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .contact-info h3 { color:#004080; margin-bottom:1rem; }
+    form { margin-top:3rem; }
+    .form-group { margin-bottom:1.8rem; }
+    label { display:block; margin-bottom:0.6rem; font-weight:500; color:#003366; }
+    input, textarea { width:100%; padding:14px; border:1px solid #ccc; border-radius:8px; font-size:1rem; transition:border 0.3s; }
+    input:focus, textarea:focus { border-color:#004080; outline:none; box-shadow:0 0 0 3px rgba(0,51,102,0.1); }
+    .btn-submit { width:100%; background:#ffd700; color:#003366; border:none; padding:15px; border-radius:50px; font-weight:bold; font-size:1.1rem; cursor:pointer; transition:all 0.3s; }
+    .btn-submit:hover { background:#ffeb3b; transform:translateY(-3px); }
+    footer { background:#003366; color:white; text-align:center; padding:2rem 5%; }
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div></div></h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Contact Us</h2>
+    
+    <div class="content">
+      <p>Get in touch for inquiries, admissions, or any other information.</p>
+      
+      <div class="contact-info">
+        <h3>Main Contact</h3>
+        <p>Rev. Obinna Eric Uroko (Admin): 09138138820</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School</title>
+  <style>
+    :root {
+      --primary: #001f3f;      /* Navy blue */
+      --accent: #007bff;       /* Bright blue */
+      --gold: #ffc107;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --gray: #6c757d;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background: var(--light);
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #003366);
+      color: white;
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo h1 { font-size: 1.9rem; margin: 0; }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.8rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--gold); }
+
+    main { max-width: 1200px; margin: 0 auto; padding: 2rem 5%; }
+    section {
+      padding: 5rem 0;
+      scroll-margin-top: 80px;
+    }
+    h2 {
+      text-align: center;
+      color: var(--primary);
+      margin-bottom: 2rem;
+      font-size: 2.8rem;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--primary);
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    /* Hero */
+    #home {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1600x700/001f3f/ffffff?text=School+Campus') center/cover;
+      color: white;
+      text-align: center;
+      padding: 12rem 5% 8rem;
+    }
+    #home h2 { font-size: 3.5rem; margin-bottom: 1rem; }
+    #home .motto { font-size: 1.6rem; font-style: italic; margin-bottom: 2rem; }
+
+    /* Timetable & Calendar */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+    }
+    th, td {
+      border: 1px solid #dee2e6;
+      padding: 0.9rem;
+      text-align: center;
+    }
+    th { background: var(--primary); color: white; }
+
+    /* Login form improvements */
+    #login .form-group { margin-bottom: 1.6rem; }
+    #login label { display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--primary); }
+    #login input, #login select {
+      width: 100%;
+      padding: 0.9rem;
+      border: 1px solid #ced4da;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    #login input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(0,123,255,0.15); }
+    .password-wrapper { position: relative; }
+    .toggle-password {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: var(--gray);
+    }
+    .form-check { margin: 1rem 0; }
+    .extra-links { text-align: center; margin-top: 1.5rem; }
+    .extra-links a { color: var(--accent); text-decoration: none; }
+    .extra-links a:hover { text-decoration: underline; }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      nav ul { flex-wrap: wrap; justify-content: center; gap: 1rem; }
+      #home h2 { font-size: 2.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo"><h1>St. Patrick's Sec. School</h1></div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#login">Login</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <h2>Welcome to St. Patrick's Secondary School</h2>
+      <div class="motto">Scientia, Sanctitas, Bona Vita<br>Knowledge • Holiness • Good Life</div>
+      <p>Pioneer Catholic education since 1999 — nurturing disciplined, faith-filled leaders.</p>
+      <a href="#about" class="btn">Discover Our Story</a>
+    </section>
+
+    <section id="about">
+      <h2>About Our School</h2>
+      <div class="card">
+        <p>St. Patrick's is a Catholic secondary school founded in 1999 under the Diocese of Nsukka. We emphasize academic rigor, moral formation, discipline, and modern digital learning.</p>
+        <div class="story">
+          <h3>Our Journey</h3>
+          <p>It has not been easy for St. Patrick's. The early years brought financial challenges, limited resources, and the demands of building from scratch. Yet, through faith, dedication, and community support, 25 years of steady building have passed. Today we stand stronger — with improved facilities, digital classrooms, and outstanding student outcomes. We are now heading towards our peak: becoming a leading model of holistic Catholic education in the region, with expanded programs, technology integration, and graduates who excel in character and achievement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions">
+      <h2>Admissions</h2>
+      <div class="card">
+        <p>We welcome applications for JS1 to SS3 and transfers. Requirements include application form, birth certificate, previous reports, photos, medical certificate, passports and entrance exam/interview for new entrants.</p>
+        <h3>Process Overview</h3>
+        <ol>b
+          <li>Obtain & complete form</li>
+          <li>Submit documents</li>
+          <li>Sit entrance exam</li>
+          <li>Interview & acceptance</li>
+        </ol>
+      
+    <section id="timetable">
+      <h2>Daily School Timetable (Sample)</h2>
+      <div class="card">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Activity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>7:00 – 7:30 am</td><td>Assembly / Morning Devotion</td></tr>
+            <tr><td>7:20
+            – 8:00 am</td><td>Registration & General Clean-up</td></tr>
+            <tr><td>8:00 – 8:10 am</td><td>1st Lesson</td></tr>
+            <tr><td>8:40 – 9:20 am</td><td>2nd Lesson</td></tr>
+            <tr><td>9:20 – 10:00 am</td><td> 3rd lesson</td></tr>
+            <tr><td>10:00 – 10:40 am</td><td>4th Lesson</td></tr>
+            <tr><td>10:40 – 11:20 pm</td><td>First break </td></tr>
+            <tr><td>11:20 – 11:50 pm</td><td> Angelus Prayer</td></tr>
+            <tr><td>12:00 pm</td><td>5th Lesson</td></tr>
+            <tr><td>2:00 – 3:00 pm</td><td>6th Lesson / Clubs / Sports</td></tr>
+            <tr><td>3:00 pm</td><td>Closing / Dismissal</td></tr>
+          </tbody>
+        </table>
+        <p>Note: Timetable may vary by class/day. Special subjects (e.g. lab, ICT) replace regular periods as scheduled.</p>
+      </div>
+    </section>
+
+    <section id="events">
+      <h2>Upcoming Events Calendar</h2>
+      <div class="card">
+        <ul style="list-style:none; padding:0;">
+          <li><strong>March 15, 2026</strong> — Inter-House Sports Competition</li>
+          <li><strong>March 28, 2026</strong> — Mid-Term Break Begins</li>
+          <li><strong>April 5–13, 2026</strong> — Easter Holidays</li>
+          <li><strong>May 1, 2026</strong> — Workers' Day (ST. PATRICK'S SEC SCH. O/A)</li>
+          <li><strong>May 10, 2026</strong> — PTA General Meeting</li>
+          <li><strong>June 2026</strong> — End-of-Term Examinations</li>
+        </ul>
+        <p>Check portal for updates and exact dates.</p>
+      </div>
+    </section>
+
+    <section id="login">
+      <h2>Login Portal</h2>
+      <div class="card" style="max-width:480px; margin:0 auto;">
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="role">Login As</label>
+            <select id="role" required>
+              <option value="">Select Role</option>
+              <option value="student">Student</option>
+              <option value="parent">Parent</option>
+              <option value="teacher">Teacher</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="username">Username / Reg. No.</label>
+            <input type="text" id="username" required placeholder="e.g. student123">
+          </div>
+          <div class="form-group password-wrapper">
+            <label for="password">Password</label>
+            <input type="password" id="password" required placeholder="Enter password">
+            <span class="toggle-password" onclick="togglePassword()">👁️</span>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="remember">
+            <label for="remember">Remember me</label>
+          </div>
+          <button type="submit" class="btn" style="width:100%;">Login</button>
+          <div class="extra-links">
+            <a href="#">Forgot Password?</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <p>&copy; St. Patrick's Secondary School</p>
+  </footer>
+
+  <script>
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Password toggle
+    function togglePassword() {
+      const pass = document.getElementById('password');
+      pass.type = pass.type === 'password' ? 'text' : 'password';
+    }
+
+    // Login form demo
+    document.getElementById('loginForm').addEventListener('submit', e => {
+      e.preventDefault();
+      if (e.target.checkValidity()) {
+        alert('Login successful! (Demo mode)');
+      }
+    });
+  </script>
+
+</body>
+</html>09138138820pass.type
+body.dark-mode { --light: #121212; --dark: #e0e0e0; background: var(--light); color: var(--dark); }
+body.dark-mode .card { background: #1e1e1e; }
+body.dark-mode table th { background: #333; }121212function toggleDarkMode() {
+  document.body.classList.toggle('dark-mode');
+}<button onclick="toggleDarkMode()" aria-label="Toggle dark mode" style="background:none; border:none; color:white; font-size:1.5rem; cursor:pointer;">🌙</button><p>&copy; St. Patrick's Secondary School</p>
+<div style="margin-top:1rem;">
+  <a href="https://facebook.com/stpatricksschool" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a> |
+  <a href="https://twitter.com/stpatricksschool" target="_blank" rel="noopener" aria-label="Twitter">Twitter</a> |
+  <a href="https://instagram.com/stpatricksschool" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+</div>https://facebook.com/stpatricksschoolhttps://instagram.com/stpatricksschoolhttps://twitter.com/stpatricksschooldocument.getElementById('siteSearch').addEventListener('input', function(e) {
+  const query = e.target.value.toLowerCase();
+  document.querySelectorAll('section').forEach(sec => {
+    const text = sec.textContent.toLowerCase();
+    sec.style.display = text.includes(query) ? 'block' : 'none';
+  });
+});sec.style.display
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School</title>
+  <style>
+    :root {
+      --primary: #001f3f;
+      --accent: #007bff;
+      --gold: #ffc107;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --gray: #6c757d;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background: var(--light);
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #003366);
+      color: white;
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo h1 { font-size: 1.9rem; margin: 0; }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.8rem;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background: var(--primary);
+      padding: 1rem 0;
+      transition: max-height 0.3s ease-in-out;
+      max-height: 0;
+      overflow: hidden;
+    }
+    nav ul.active { max-height: 500px; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      padding: 0.5rem 5%;
+      display: block;
+    }
+    nav a:hover { color: var(--gold); }
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      font-size: 1.8rem;
+    }
+
+    main { max-width: 1200px; margin: 0 auto; padding: 2rem 5%; }
+    section { padding: 5rem 0; scroll-margin-top: 80px; }
+    h2 { text-align: center; color: var(--primary); margin-bottom: 2rem; font-size: 2.8rem; }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--primary);
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    /* Hero */
+    #home {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1600x700/001f3f/ffffff?text=School+Campus') center/cover;
+      color: white;
+      text-align: center;
+      padding: 12rem 5% 8rem;
+    }
+    #home h2 { font-size: 3.5rem; margin-bottom: 1rem; }
+    #home .motto { font-size: 1.6rem; font-style: italic; margin-bottom: 2rem; }
+
+    /* Login improvements + logged-in state */
+    #login .card { max-width: 480px; margin: 0 auto; }
+    .form-group { margin-bottom: 1.6rem; }
+    label { display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--primary); }
+    input, select {
+      width: 100%;
+      padding: 0.9rem;
+      border: 1px solid #ced4da;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(0,123,255,0.15); }
+    .password-wrapper { position: relative; }
+    .toggle-password {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: var(--gray);
+    }
+    .form-check { margin: 1rem 0; }
+    .extra-links { text-align: center; margin-top: 1.5rem; }
+    .extra-links a { color: var(--accent); text-decoration: none; }
+    .extra-links a:hover { text-decoration: underline; }
+
+    /* Logged-in dashboard */
+    #loggedInDashboard {
+      display: none;
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    #loggedInDashboard h3 { color: var(--primary); margin-bottom: 1rem; }
+    #logoutBtn {
+      background: #dc3545;
+      color: white;
+    }
+    #logoutBtn:hover { background: #c82333; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+    }
+    th, td {
+      border: 1px solid #dee2e6;
+      padding: 0.9rem;
+      text-align: center;
+    }
+    th { background: var(--primary); color: white; }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      .hamburger { display: block; }
+      nav ul { display: none; }
+      nav ul.active { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo"><h1>St. Patrick's Sec. School</h1></div>
+      <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu">☰</div>
+      <nav aria-label="Main navigation">
+        <ul id="navList">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#login" id="loginNavLink">Login</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <h2>Welcome to St. Patrick's Secondary School</h2>
+      <div class="motto">Scientia, Sanctitas, Bona Vita<br>Knowledge • Holiness • Good Life</div>
+      <p>Pioneer Catholic education since 1999 — nurturing disciplined, faith-filled leaders.</p>
+      <a href="#about" class="btn">Discover Our Story</a>
+    </section>
+
+    <section id="about">
+      <h2>About Our School</h2>
+      <div class="card">
+        <p>St. Patrick's is a Catholic secondary school founded in 1999 under the Diocese of Nsukka. We emphasize academic rigor, moral formation, discipline, and modern digital learning.</p>
+        <div class="story">
+          <h3>Our Journey</h3>
+          <p>It has not been easy for St. Patrick's. The early years brought financial challenges, limited resources, and the demands of building from scratch. Yet, through faith, dedication, and community support, 25 years of steady building have passed. Today we stand stronger — with improved facilities, digital classrooms, and outstanding student outcomes. We are now heading towards our peak: becoming a leading model of holistic Catholic education in the region, with expanded programs, technology integration, and graduates who excel in character and achievement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions">
+      <h2>Admissions</h2>
+      <div class="card">
+        <p>We welcome applications for JS1 and transfers. Requirements include application form, birth certificate, previous reports, photos, medical certificate, and entrance exam/interview for new entrants.</p>
+        <h3>Process Overview</h3>
+        <ol>
+          <li>Obtain & complete form</li>
+          <li>Submit documents</li>
+          <li>Sit entrance exam</li>
+          <li>Interview & acceptance</li>
+        </ol>
+        <a href="#login" class="btn">Apply / Login to Portal</a>
+      </div>
+    </section>
+
+    <section id="timetable">
+      <h2>Daily School Timetable (Sample)</h2>
+      <div class="card">
+        <table>
+          <thead><tr><th>Time</th><th>Activity</th></tr></thead>
+          <tbody>
+            <tr><td>7:00 – 7:30 am</td><td>Assembly / Morning Devotion</td></tr>
+            <tr><td>7:30 – 8:00 am</td><td>Registration & General Clean-up</td></tr>
+            <tr><td>8:00 – 9:00 am</td><td>1st Lesson</td></tr>
+            <tr><td>9:00 – 10:00 am</td><td>2nd Lesson</td></tr>
+            <tr><td>10:00 – 10:15 am</td><td>Short Break</td></tr>
+            <tr><td>10:15 – 11:15 am</td><td>3rd Lesson</td></tr>
+            <tr><td>11:15 – 12:15 pm</td><td>4th Lesson</td></tr>
+            <tr><td>12:15 – 1:00 pm</td><td>Lunch / Prayer</td></tr>
+            <tr><td>1:00 – 2:00 pm</td><td>5th Lesson</td></tr>
+            <tr><td>2:00 – 3:00 pm</td><td>6th Lesson / Clubs / Sports</td></tr>
+            <tr><td>3:00 pm</td><td>Closing / Dismissal</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="events">
+      <h2>Upcoming Events Calendar</h2>
+      <div class="card">
+        <ul style="list-style:none; padding:0;">
+          <li><strong>March 15, 2026</strong> — Inter-House Sports Competition</li>
+          <li><strong>March 28, 2026</strong> — Mid-Term Break Begins</li>
+          <li><strong>April 5–13, 2026</strong> — Easter Holidays</li>
+          <li><strong>May 1, 2026</strong> — Workers' Day (No School)</li>
+          <li><strong>May 10, 2026</strong> — PTA General Meeting</li>
+          <li><strong>June 2026</strong> — End-of-Term Examinations</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LOGIN SECTION - NOW FULLY WORKING WITH LOGIN + LOGOUT -->
+    <section id="login">
+      <h2>Login Portal</h2>
+      
+      <!-- Login Form -->
+      <div class="card" id="loginFormContainer">
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="role">Login As</label>
+            <select id="role" required>
+              <option value="">Select Role</option>
+              <option value="student">Student</option>
+              <option value="parent">Parent</option>
+              <option value="teacher">Teacher</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School</title>
+  <style>
+    :root {
+      --primary: #001f3f;
+      --accent: #007bff;
+      --gold: #ffc107;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --gray: #6c757d;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background: var(--light);
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #003366);
+      color: white;
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo h1 { font-size: 1.9rem; margin: 0; }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.8rem;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background: var(--primary);
+      padding: 1rem 0;
+      transition: max-height 0.3s ease-in-out;
+      max-height: 0;
+      overflow: hidden;
+    }
+    nav ul.active { max-height: 500px; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      padding: 0.5rem 5%;
+      display: block;
+    }
+    nav a:hover { color: var(--gold); }
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      font-size: 1.8rem;
+    }
+
+    main { max-width: 1200px; margin: 0 auto; padding: 2rem 5%; }
+    section { padding: 5rem 0; scroll-margin-top: 80px; }
+    h2 { text-align: center; color: var(--primary); margin-bottom: 2rem; font-size: 2.8rem; }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--primary);
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    /* Hero */
+    #home {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1600x700/001f3f/ffffff?text=School+Campus') center/cover;
+      color: white;
+      text-align: center;
+      padding: 12rem 5% 8rem;
+    }
+    #home h2 { font-size: 3.5rem; margin-bottom: 1rem; }
+    #home .motto { font-size: 1.6rem; font-style: italic; margin-bottom: 2rem; }
+
+    /* Login improvements + logged-in state */
+    #login .card { max-width: 480px; margin: 0 auto; }
+    .form-group { margin-bottom: 1.6rem; }
+    label { display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--primary); }
+    input, select {
+      width: 100%;
+      padding: 0.9rem;
+      border: 1px solid #ced4da;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(0,123,255,0.15); }
+    .password-wrapper { position: relative; }
+    .toggle-password {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: var(--gray);
+    }
+    .form-check { margin: 1rem 0; }
+    .extra-links { text-align: center; margin-top: 1.5rem; }
+    .extra-links a { color: var(--accent); text-decoration: none; }
+    .extra-links a:hover { text-decoration: underline; }
+
+    /* Logged-in dashboard */
+    #loggedInDashboard {
+      display: none;
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    #loggedInDashboard h3 { color: var(--primary); margin-bottom: 1rem; }
+    #logoutBtn {
+      background: #dc3545;
+      color: white;
+    }
+    #logoutBtn:hover { background: #c82333; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+    }
+    th, td {
+      border: 1px solid #dee2e6;
+      padding: 0.9rem;
+      text-align: center;
+    }
+    th { background: var(--primary); color: white; }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      .hamburger { display: block; }
+      nav ul { display: none; }
+      nav ul.active { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo"><h1>St. Patrick's Sec. School</h1></div>
+      <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu">☰</div>
+      <nav aria-label="Main navigation">
+        <ul id="navList">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#login" id="loginNavLink">Login</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <h2>Welcome to St. Patrick's Secondary School</h2>
+      <div class="motto">Scientia, Sanctitas, Bona Vita<br>Knowledge • Holiness • Good Life</div>
+      <p>Pioneer Catholic education since 1999 — nurturing disciplined, faith-filled leaders.</p>
+      <a href="#about" class="btn">Discover Our Story</a>
+    </section>
+
+    <section id="about">
+      <h2>About Our School</h2>
+      <div class="card">
+        <p>St. Patrick's is a Catholic secondary school founded in 1999 under the Diocese of Nsukka. We emphasize academic rigor, moral formation, discipline, and modern digital learning.</p>
+        <div class="story">
+          <h3>Our Journey</h3>
+          <p>It has not been easy for St. Patrick's. The early years brought financial challenges, limited resources, and the demands of building from scratch. Yet, through faith, dedication, and community support, 25 years of steady building have passed. Today we stand stronger — with improved facilities, digital classrooms, and outstanding student outcomes. We are now heading towards our peak: becoming a leading model of holistic Catholic education in the region, with expanded programs, technology integration, and graduates who excel in character and achievement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions">
+      <h2>Admissions</h2>
+      <div class="card">
+        <p>We welcome applications for JS1 and transfers. Requirements include application form, birth certificate, previous reports, photos, medical certificate, and entrance exam/interview for new entrants.</p>
+        <h3>Process Overview</h3>
+        <ol>
+          <li>Obtain & complete form</li>
+          <li>Submit documents</li>
+          <li>Sit entrance exam</li>
+          <li>Interview & acceptance</li>
+        </ol>
+        <a href="#login" class="btn">Apply / Login to Portal</a>
+      </div>
+    </section>
+
+    <section id="timetable">
+      <h2>Daily School Timetable (Sample)</h2>
+      <div class="card">
+        <table>
+          <thead><tr><th>Time</th><th>Activity</th></tr></thead>
+          <tbody>
+            <tr><td>7:00 – 7:30 am</td><td>Assembly / Morning Devotion</td></tr>
+            <tr><td>7:30 – 8:00 am</td><td>Registration & General Clean-up</td></tr>
+            <tr><td>8:00 – 9:00 am</td><td>1st Lesson</td></tr>
+            <tr><td>9:00 – 10:00 am</td><td>2nd Lesson</td></tr>
+            <tr><td>10:00 – 10:15 am</td><td>Short Break</td></tr>
+            <tr><td>10:15 – 11:15 am</td><td>3rd Lesson</td></tr>
+            <tr><td>11:15 – 12:15 pm</td><td>4th Lesson</td></tr>
+            <tr><td>12:15 – 1:00 pm</td><td>Lunch / Prayer</td></tr>
+            <tr><td>1:00 – 2:00 pm</td><td>5th Lesson</td></tr>
+            <tr><td>2:00 – 3:00 pm</td><td>6th Lesson / Clubs / Sports</td></tr>
+            <tr><td>3:00 pm</td><td>Closing / Dismissal</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="events">
+      <h2>Upcoming Events Calendar</h2>
+      <div class="card">
+        <ul style="list-style:none; padding:0;">
+          <li><strong>March 15, 2026</strong> — Inter-House Sports Competition</li>
+          <li><strong>March 28, 2026</strong> — Mid-Term Break Begins</li>
+          <li><strong>April 5–13, 2026</strong> — Easter Holidays</li>
+          <li><strong>May 1, 2026</strong> — Workers' Day (No School)</li>
+          <li><strong>May 10, 2026</strong> — PTA General Meeting</li>
+          <li><strong>June 2026</strong> — End-of-Term Examinations</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LOGIN SECTION - NOW FULLY WORKING WITH LOGIN + LOGOUT -->
+    <section id="login">
+      <h2>Login Portal</h2>
+      
+      <!-- Login Form -->
+      <div class="card" id="loginFormContainer">
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="role">Login As</label>
+            <select id="role" required>
+              <option value="">Select Role</option>
+              <option value="student">Student</option>
+              <option value="parent">Parent</option>
+              <option value="teacher">Teacher</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="username">Username / Reg. No.</label>
+            <input type="text" id="username" required placeholder="e.g. student123">
+          </div>
+          <div class="form-group password-wrapper">
+            <label for="password">Password</label>
+            <input type="password" id="password" required placeholder="Enter password">
+            <span class="toggle-password" onclick="togglePassword()">👁️</span>
+          </div>
+          <button type="submit" class="btn" style="width:100%;">Login</button>
+        </form>
+      </div>
+
+      <!-- SUCCESS DASHBOARD (shown after login) -->
+      <div class="card" id="loggedInDashboard">
+        <h3 id="welcomeText">Welcome back!</h3>
+        <p style="margin:1.5rem 0;">You are now logged in as <strong id="userRole"></strong></p>
+        <button id="logoutBtn" class="btn" onclick="logout()">Logout</button>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <div class="card">
+        <p>Rev. Obinna Eric Uroko (Admin): 09138138820</p>
+        <p>Email: info@stpatricksecschobolloafor.org</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; St. Patrick's Secondary School</p>
+  </footer>
+
+  <script>
+    // Hamburger menu
+    function toggleMenu() {
+      document.getElementById('navList').classList.toggle('active');
+    }
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+        if (window.innerWidth <= 768) toggleMenu();
+      });
+    });
+
+    // Password toggle
+    function togglePassword() {
+      const pass = document.getElementById('password');
+      pass.type = pass.type === 'password' ? 'text' : 'password';
+    }
+
+    // Demo credentials (perfect working login)
+    const demoUsers = {
+      student: { username: "student123", password: "pass123" },
+      parent: { username: "parent001", password: "pass456" },
+      teacher: { username: "teacher789", password: "pass789" },
+      admin: { username: "admin", password: "adminpass" }
+    };
+
+    // Handle login
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const role = document.getElementById('role').value;
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value.trim();
+
+      if (!role) {
+        alert("Please select a role");
+        return;
+      }
+
+      const correct = demoUsers[role];
+      if (correct && username === correct.username && password === correct.password) {
+        // SUCCESS - hide form, show dashboard
+        document.getElementById('loginFormContainer').style.display = "none";
+        document.getElementById('loggedInDashboard').style.display = "block";
+        
+        document.getElementById('welcomeText').textContent = `Welcome, ${username}!`;
+        document.getElementById('userRole').textContent = role.toUpperCase();
+        
+        // Change nav link text
+        document.getElementById('loginNavLink').textContent = "Dashboard";
+        
+        alert(`✅ Login successful! Welcome ${role.toUpperCase()}`);
+      } else {
+        alert("❌ Invalid username or password. Try the demo credentials below:\n\nStudent: student123 / pass123\nParent: parent001 / pass456\nTeacher: teacher789 / pass789\nAdmin: admin / adminpass");
+      }
+    });
+
+    // Logout function
+    window.logout = function() {
+      // Reset everything
+      document.getElementById('loginFormContainer').style.display = "block";
+      document.getElementById('loggedInDashboard').style.display = "none";
+      document.getElementById('loginForm').reset();
+      
+      document.getElementById('loginNavLink').textContent = "Login";
+      
+      alert("👋 You have been logged out successfully.");
+    };
+
+    // Auto-check if already logged in (persists even after refresh)
+    window.onload = function() {
+      // For demo, we don't persist across refreshes here, but you can add localStorage later if you want
+    };
+  </script>
+
+</body>
+</html>pass.typewindow.logoutwindow.onloadcorrect.username<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School - Home</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #212529;
+    }
+    header {
+      background: linear-gradient(135deg, #001f3f, #003366);
+      color: white;
+      padding: 1.2rem 5%;
+      text-align: center;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 5%;
+    }
+    h1, h2 { color: #001f3f; }
+    .btn {
+      display: inline-block;
+      background: #ffc107;
+      color: #001f3f;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 1.5rem 0;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>St. Patrick's Secondary School</h1>
+    <p>Knowledge • Holiness • Good Life</p>
+  </header>
+
+  <div class="container">
+    <h2>Welcome to the Homepage</h2>
+    <p>This is your main page. You can add whatever content you already have here.</p>
+
+    <!-- This is the button that opens page 2 -->
+    <a href="about.html" class="btn">Go to About Page (Page 2)</a>
+
+    <p style="margin-top: 3rem;">More content can go here...</p>
+  </div>
+
+</body>
+</html> <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School - About</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #212529;
+    }
+    header {
+      background: linear-gradient(135deg, #001f3f, #003366);
+      color: white;
+      padding: 1.2rem 5%;
+      text-align: center;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 5%;
+    }
+    h1, h2 { color: #001f3f; }
+    .btn {
+      display: inline-block;
+      background: #ffc107;
+      color: #001f3f;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 1.5rem 0;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>St. Patrick's Secondary School</h1>
+    <p>Knowledge • Holiness • Good Life</p>
+  </header>
+
+  <div class="container">
+    <h2>About Us (Page 2)</h2>
+    <p>This is your second page. You can put the school history, motto explanation, journey story, or any other content here.</p>
+
+    <!-- Button to go back to homepage -->
+    <a href="index.html" class="btn">Back to Home</a>
+
+    <p style="margin-top: 2rem;">
+      Example content:<br>
+      Founded in 1999... It has not been easy, but after 25 years we are heading towards our peak...
+    </p>
+  </div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School - About</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #212529;
+    }
+    header {
+      background: linear-gradient(135deg, #001f3f, #003366);
+      color: white;
+      padding: 1.2rem 5%;
+      text-align: center;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 5%;
+    }
+    h1, h2 { color: #001f3f; }
+    .btn {
+      display: inline-block;
+      background: #ffc107;
+      color: #001f3f;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 1.5rem 0;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>St. Patrick's Secondary School</h1>
+    <p>Knowledge • Holiness • Good Life</p>
+  </header>
+
+  <div class="container">
+
+    <p style="margin-top: 2rem;">
+      Example content:<br>
+      Founded in 1999... It has not been easy, but after 25 years we are heading towards our peak...
+    </p>
+  </div>
+
+</body>
+</html><!-- Replace your old button with this one -->
+<a href="about.html" class="btn">Go to About Page (Page 2)</a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School</title>
+  <style>
+    :root {
+      --blue: #001f3f;
+      --gold: #ffc107;
+      --light: #f8f9fa;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--light);
+      color: #212529;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--blue), #003366);
+      color: white;
+      padding: 1.5rem 5%;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    .logo h1 { font-size: 2.2rem; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 2rem 5%; }
+    h2 { font-size: 2.8rem; color: var(--blue); text-align: center; margin-bottom: 1.5rem; }
+    .hero {
+      background: linear-gradient(rgba(0,31,63,0.7), rgba(0,31,63,0.7)), #001f3f;
+      color: white;
+      padding: 6rem 5%;
+      text-align: center;
+      border-radius: 12px;
+      margin-bottom: 3rem;
+    }
+    .hero p { font-size: 1.3rem; max-width: 700px; margin: 0 auto 2rem; }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--blue);
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(255,193,7,0.3);
+    }
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo"><h1>St. Patrick's Secondary School</h1></div>
+  </he
+    <div class="hero">
+      <h2>Welcome to St. Patrick's</h2>
+      <p>Scientia, Sanctitas, Bona Vita<br>Knowledge • Holiness • Good Life</p>
+      <a href="about.html" class="btn">Login to Portal</a>
+    </div>
+
+    <div class="card">
+      <h2>About Our School</h2>
+      <p>Pioneer Catholic school in Obollo-Afor since 1999. We are committed to academic excellence, discipline, and moral formation.</p>
+    </div>
+  </div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School | Obollo-Afor, Enugu</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.7;
+      color: #333;
+      background-color: #f8f9fa;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(to right, #003366, #004080);
+      color: white;
+      padding: 1.2rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+    }
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo h1 {
+      font-size: 2rem;
+      margin: 0;
+    }
+    .logo small {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 2.2rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #ffd700; /* Gold hover */
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+                  url('https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campus') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 140px 20px;
+    }
+    .hero h2 {
+      font-size: 3.8rem;
+      margin-bottom: 1rem;
+    }
+    .hero .motto {
+      font-size: 1.6rem;
+      font-style: italic;
+      margin-bottom: 2rem;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 800px;
+      margin: 0 auto 2.5rem;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #ffd700;
+      color: #003366;
+      padding: 14px 36px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 10px;
+      transition: all 0.3s ease;
+    }
+    .btn:hover {
+      background-color: #ffeb3b;
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #ffd700;
+      color: #ffd700;
+    }
+    .btn-outline:hover {
+      background: #ffd700;
+      color: #003366;
+    }
+
+    /* Main Sections */
+    section {
+      padding: 90px 5%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h3 {
+      text-align: center;
+      font-size: 2.8rem;
+      color: #003366;
+      margin-bottom: 2.5rem;
+    }
+
+    .intro-text {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto 4rem;
+      font-size: 1.25rem;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2.5rem;
+    }
+    .feature-card {
+      background: white;
+      border-radius: 12px;
+      padding: 2.5rem;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-12px);
+    }
+    .feature-card h4 {
+      color: #003366;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 3rem 5%;
+    }
+    footer a {
+      color: #ffd700;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .header-container {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      nav ul {
+        flex-direction: column;
+        gap: 1.2rem;
+      }
+      .hero h2 {
+        font-size: 2.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>St. Patrick's Sec. School</h1>
+        <small>Obollo-Afor, Enugu State</small>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to St. Patrick's Secondary School</h2>
+    <div class="motto">Scientia, Sanctitas, Bona Vita</div>
+    <p>Knowledge • Holiness • Good Life<br/>
+    A Catholic beacon of excellence since 1999 — shaping disciplined, God-fearing leaders in Obollo-Afor and beyond.</p>
+    
+    <a href="about.html" class="btn">Discover Our Story</a>
+    <a href="#" class="btn btn-outline">Apply Now</a>
+  </section>
+
+  <section>
+    <h3>Why Choose St. Patrick's?</h3>
+    <p class="intro-text">
+      Founded in 1999 by the Catholic Diocese of Nsukka, we are committed to holistic education — blending top academics, strong moral values, and modern digital learning in a serene, faith-filled environment.
+    </p>
+
+    <div class="features">
+      <div class="feature-card">
+        <h4>Academic Excellence</h4>
+        <p>Outstanding results in BECE, WAEC & NECO. We prepare students for university and life success.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Moral & Spiritual Formation</h4>
+        <p>Rooted in Catholic values, we nurture character, discipline, and holiness every day.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Modern Facilities</h4>
+        <p>Smart classrooms, e-learning portal, and a focus on digital skills for the 21st century.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 St. Patrick's Secondary School, Obollo-Afor. All rights reserved.</p>
+    <p>Obollo-Afor, Udenu LGA, Enugu State, Nigeria • +234 (0) 808 192 0333</p>
+    <p><a href="https://www.stpatricksecschobolloafor.org/" target="_blank">Official School Portal</a></p>
+  </footer>
+
+</body>
+</html>Geneva003366, #004080Verdana003366, #004080https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campus0033661999Obollo2026Udenu LGA, Enugu State, Nigeria+2349138138820 192https://www.stpatricksecschobol loafor.org/09138138820
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School | Obollo-Afor, Enugu</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    .logo small { font-size:0.9rem; opacity:0.9; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover { color:#ffd700; }
+    .hero { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campus') center/cover; color:white; text-align:center; padding:140px 20px; }
+    .hero h2 { font-size:3.8rem; margin-bottom:1rem; }
+    .hero .motto { font-size:1.6rem; font-style:italic; margin-bottom:2rem; }
+    .hero p { font-size:1.3rem; max-width:800px; margin:0 auto 2.5rem; }
+    .btn { display:inline-block; background:#ffd700; color:#003366; padding:14px 36px; border-radius:50px; text-decoration:none; font-weight:bold; margin:10px; transition:all 0.3s ease; }
+    .btn:hover { background:#ffeb3b; transform:translateY(-4px); box-shadow:0 10px 20px rgba(0,0,0,0.2); }
+    .btn-outline { background:transparent; border:2px solid #ffd700; color:#ffd700; }
+    .btn-outline:hover { background:#ffd700; color:#003366; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h3 { text-align:center; font-size:2.8rem; color:#003366; margin-bottom:2.5rem; }
+    .intro-text { text-align:center; max-width:900px; margin:0 auto 4rem; font-size:1.25rem; }
+    .features { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:2.5rem; }
+    .feature-card { background:white; border-radius:12px; padding:2.5rem; text-align:center; box-shadow:0 6px 18px rgba(0,0,0,0.08); transition:transform 0.3s ease; }
+    .feature-card:hover { transform:translateY(-12px); }
+    .feature-card h4 { color:#003366; margin-bottom:1rem; font-size:1.5rem; }
+
+    /* Gallery Section */
+    .gallery-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem; }
+    .gallery-item { overflow:hidden; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); transition:transform 0.3s; }
+    .gallery-item:hover { transform:scale(1.05); }
+    .gallery-item img { width:100%; height:220px; object-fit:cover; display:block; }
+
+    /* News Section */
+    .news-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:2rem; }
+    .news-card { background:white; border-radius:12px; overflow:hidden; box-shadow:0 6px 18px rgba(0,0,0,0.08); transition:transform 0.3s; }
+    .news-card:hover { transform:translateY(-8px); }
+    .news-card img { width:100%; height:180px; object-fit:cover; }
+    .news-content { padding:1.5rem; }
+    .news-content h4 { color:#003366; margin-bottom:0.8rem; }
+    .news-content .date { font-size:0.9rem; color:#777; margin-bottom:0.8rem; }
+
+    footer { background:#003366; color:white; text-align:center; padding:3rem 5%; }
+    footer a { color:#ffd700; text-decoration:none; }
+
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+      .hero h2 { font-size:2.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>St. Patrick's Sec. School</h1>
+        <small>Obollo-Afor, Enugu State</small>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li> <!-- New link -->
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to St. Patrick's Secondary School</h2>
+    <div class="motto">Scientia, Sanctitas, Bona Vita</div>
+    <p>Knowledge • Holiness • Good Life<br/>
+    A Catholic beacon of excellence since 1999 — shaping disciplined, God-fearing leaders in Obollo-Afor and beyond.</p>
+    <a href="about.html" class="btn">Discover Our Story</a>
+    <a href="#" class="btn btn-outline">Apply Now</a>
+  </section>
+
+  <section>
+    <h3>Why Choose St. Patrick's?</h3>
+    <p class="intro-text">
+      Founded in 1999 by the Catholic Diocese of Nsukka, we are committed to holistic education — blending top academics, strong moral values, and modern digital learning in a serene, faith-filled environment.
+    </p>
+    <div class="features">
+      <div class="feature-card">
+        <h4>Academic Excellence</h4>
+        <p>Outstanding results in BECE, WAEC & NECO. We prepare students for university and life success.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Moral & Spiritual Formation</h4>
+        <p>Rooted in Catholic values, we nurture character, discipline, and holiness every day.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Modern Facilities</h4>
+        <p>Smart classrooms, e-learning portal, and a focus on digital skills for the 21st century.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- New: Gallery Section -->
+  <section id="gallery">
+    <h3>School Gallery</h3>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=School+Assembly" alt="School Assembly">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=Students+in+Class" alt="Students in Class">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=Science+Lab" alt="Science Lab">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=Cultural+Dance" alt="Cultural Dance">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=Graduation+Day" alt="Graduation">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=CBT+Centre+Project" alt="CBT Centre">
+      </div>
+    </div>
+  </section>
+
+  <!-- New: News & Events Section -->
+  <section id="news">
+    <h3>News & Events</h3>
+    <div class="news-grid">
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/003366/ffffff?text=Silver+Jubilee+2025" alt="Silver Jubilee">
+        <div class="news-content">
+          <h4>Silver Jubilee Celebration</h4>
+          <p class="date">December 1, 2025</p>
+          <p>St. Patrick's marked 25 years of excellence with a thanksgiving Mass and blessings of new computers. Bishop called students to be agents of integrity.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/004080/ffffff?text=CBT+Centre+Update" alt="CBT Centre">
+        <div class="news-content">
+          <h4>CBT Centre Project Progress</h4>
+          <p class="date">Ongoing - 2025/2026</p>
+          <p>First phase complete: 80 desk spaces ready. We welcome donations of computers to support digital exams and learning.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/003366/ffffff?text=Admissions+Open" alt="Admissions">
+        <div class="news-content">
+          <h4>Admissions Open for 2024/2025</h4>
+          <p class="date">Current Session</p>
+          <p>Secure a spot in our faith-based, disciplined environment. Contact us today!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 St. Patrick's Secondary School, Obollo-Afor. All rights reserved.</p>
+    <p>Obollo-Afor, Udenu LGA, Enugu State, Nigeria • +234 (0) 808 192 0333</p>
+    <p><a href="https://www.stpatricksecschobolloafor.org/" target="_blank">Official School Portal</a></p>
+  </footer>
+
+</body>
+https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campushttps://via.placeholder.com/400x300/004080/ffffff?text=Students+in+Classhttps://via.placeholder.com/400x300/003366/ffffff?text=School+Assemblyhttps://via.placeholder.com/400x300/003366/ffffff?text=Science+Labhttps://via.placeholder.com/400x300/004080/ffffff?text=Cultural+Dancehttps://via.placeholder.com/400x300/003366/ffffff?text=Graduation+Dayhttps://via.placeholder.com/400x300/004080/ffffff?text=CBT+Centre+Projecthttps://via.placeholder.com/500x300/003366/ffffff?text=Silver+Jubilee+2025December 1, 2025https://via.placeholder.com/500x300/004080/ffffff?text=CBT+Centre+Update25https://via.placeholder.com/500x300/003366/ffffff?text=Admissions+OpenUdenu LGA, Enugu State, Nigeriahttps://www.stpatricksecschobolloafor.org/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School | Obollo-Afor, Enugu</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    .logo small { font-size:0.9rem; opacity:0.9; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover { color:#ffd700; }
+    .hero { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campus') center/cover; color:white; text-align:center; padding:140px 20px; }
+    .hero h2 { font-size:3.8rem; margin-bottom:1rem; }
+    .hero .motto { font-size:1.6rem; font-style:italic; margin-bottom:2rem; }
+    .hero p { font-size:1.3rem; max-width:800px; margin:0 auto 2.5rem; }
+    .btn { display:inline-block; background:#ffd700; color:#003366; padding:14px 36px; border-radius:50px; text-decoration:none; font-weight:bold; margin:10px; transition:all 0.3s ease; }
+    .btn:hover { background:#ffeb3b; transform:translateY(-4px); box-shadow:0 10px 20px rgba(0,0,0,0.2); }
+    .btn-outline { background:transparent; border:2px solid #ffd700; color:#ffd700; }
+    .btn-outline:hover { background:#ffd700; color:#003366; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h3 { text-align:center; font-size:2.8rem; color:#003366; margin-bottom:2.5rem; }
+    .intro-text { text-align:center; max-width:900px; margin:0 auto 4rem; font-size:1.25rem; }
+    .features { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:2.5rem; }
+    .feature-card { background:white; border-radius:12px; padding:2.5rem; text-align:center; box-shadow:0 6px 18px rgba(0,0,0,0.08); transition:transform 0.3s ease; }
+    .feature-card:hover { transform:translateY(-12px); }
+    .feature-card h4 { color:#003366; margin-bottom:1rem; font-size:1.5rem; }
+    .gallery-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem; }
+    .gallery-item { overflow:hidden; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); transition:transform 0.3s; }
+    .gallery-item:hover { transform:scale(1.05); }
+    .gallery-item img { width:100%; height:220px; object-fit:cover; display:block; }
+    .news-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:2rem; }
+    .news-card { background:white; border-radius:12px; overflow:hidden; box-shadow:0 6px 18px rgba(0,0,0,0.08); transition:transform 0.3s; }
+    .news-card:hover { transform:translateY(-8px); }
+    .news-card img { width:100%; height:180px; object-fit:cover; }
+    .news-content { padding:1.5rem; }
+    .news-content h4 { color:#003366; margin-bottom:0.8rem; }
+    .news-content .date { font-size:0.9rem; color:#777; margin-bottom:0.8rem; }
+    footer { background:#003366; color:white; text-align:center; padding:3rem 5%; }
+    footer a { color:#ffd700; text-decoration:none; }
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+      .hero h2 { font-size:2.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>St. Patrick's Sec. School</h1>
+        <small>Obollo-Afor, Enugu State</small>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to St. Patrick's Secondary School</h2>
+    <div class="motto">Scientia, Sanctitas, Bona Vita</div>
+    <p>Knowledge • Holiness • Good Life<br/>
+    A Catholic beacon of excellence since 1999 — shaping disciplined, God-fearing leaders in Obollo-Afor and beyond.</p>
+    <a href="about.html" class="btn">Discover Our Story</a>
+    <a href="#" class="btn btn-outline">Apply Now</a>
+  </section>
+
+  <section>
+    <h3>Why Choose St. Patrick's?</h3>
+    <p class="intro-text">
+      Founded in 1999 by the Catholic Diocese of Nsukka, we are committed to holistic education — blending top academics, strong moral values, and modern digital learning in a serene, faith-filled environment.
+    </p>
+    <div class="features">
+      <div class="feature-card">
+        <h4>Academic Excellence</h4>
+        <p>Outstanding results in BECE, WAEC & NECO. We prepare students for university and life success.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Moral & Spiritual Formation</h4>
+        <p>Rooted in Catholic values, we nurture character, discipline, and holiness every day.</p>
+      </div>
+     <div class="feature-card">
+        <h4>Modern Facilities</h4>
+        <p>Smart classrooms, e-learning portal, and a focus on digital skills for the 21st century.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h3>School Gallery</h3>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=School+Assembly" alt="School Assembly">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=Students+in+Class" alt="Students in Class">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=Science+Lab" alt="Science Lab">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=Cultural+Dance" alt="Cultural Dance">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/003366/ffffff?text=Graduation+Day" alt="Graduation">
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x300/004080/ffffff?text=CBT+Centre+Project" alt="CBT Centre">
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <h3>News & Events</h3>
+    <div class="news-grid">
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/003366/ffffff?text=Silver+Jubilee+2025" alt="Silver Jubilee">
+        <div class="news-content">
+          <h4>Silver Jubilee Celebration</h4>
+          <p class="date">December 1, 2025</p>
+          <p>St. Patrick's marked 25 years of excellence with a thanksgiving Mass and blessings of new computers. Bishop called students to be agents of integrity.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/004080/ffffff?text=CBT+Centre+Update" alt="CBT Centre">
+        <div class="news-content">
+          <h4>CBT Centre Project Progress</h4>
+          <p class="date">Ongoing - 2025/2026</p>
+          <p>First phase complete: 80 desk spaces ready. We welcome donations of computers to support digital exams and learning.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://via.placeholder.com/500x300/003366/ffffff?text=Admissions+Open" alt="Admissions">
+        <div class="news-content">
+          <h4>Admissions Open for 2024/2025</h4>
+          <p class="date">Current Session</p>
+          <p>Secure a spot in our faith-based, disciplined environment. Contact us today!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 St. Patrick's Secondary School, Obollo-Afor. All rights reserved.</p>
+    <p>Obollo-Afor, Udenu LGA, Enugu State, Nigeria • +234 9138138820</p>
+    <p><a href="https://www.stpatricksecschobolloafor.org/" target="_blank">Official School Portal</a></p>
+  </footer>
+
+</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title></title>
+  <style>
+    * { margin:0; ; box-sizing:border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    .logo small { font-size:0.9rem; opacity:0.9; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover { color:#ffd700; }
+    .hero { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://via.placeholder.com/1600x800/003366/ffffff?text=St.+Patrick%27s+School+Campus') <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admissions - St. Patrick's Secondary School</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI', sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover, nav a.active { color:#ffd700; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h2 { text-align:center; font-size:3rem; color:#003366; margin-bottom:2rem; }
+    .content { max-width:900px; margin:0 auto; font-size:1.2rem; }
+    .content p { margin-bottom:1.5rem; }
+    .steps { margin:2rem 0; }
+    .step { margin-bottom:2rem; padding:1.5rem; background:white; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .step h3 { color:#004080; margin-bottom:1rem; }
+    .btn { display:inline-block; background:#ffd700; color:#003366; padding:14px 36px; border-radius:50px; text-decoration:none; font-weight:bold; margin:2rem auto; display:block; text-align:center; max-width:300px; transition:all 0.3s ease; }
+    .btn:hover { background:#ffeb3b; transform:translateY(-4px); box-shadow:0 10px 20px rgba(0,0,0,0.2); }
+    footer { background:#003366; color:white; text-align:center; padding:2rem 5%; }
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1></h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="admissions.html" class="active">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Admissions</h2>
+    
+    <div class="content">
+      <p>At St. Patrick's Secondary School, we welcome applications from motivated students seeking a faith-based, disciplined education. Admissions are open for JS1 (Junior Secondary) and transfers into higher classes, subject to availability.</p>
+      
+      <h3>Admission Requirements</h3>
+      <ul style="padding-left:2rem; margin:1.5rem 0;">
+        <li>Completed application form</li>
+        <li>Birth certificate or age declaration</li>
+        <li>Previous school report cards/transcripts</li>
+        <li>Passport photographs</li>
+        <li>Medical fitness certificate</li>
+        <li>Entrance examination pass (for JS1 applicants)</li>
+      </ul>
+      
+      <div class="steps">
+        <h3>Admission Process</h3>
+        <div class="step">
+          <h3>Step 1: Obtain Form</h3>
+          <p>Purchase the admission form from the school office or download from our portal (non-refundable).</p>
+        </div>
+        <div class="step">
+          <h3>Step 2: Submit Documents</h3>
+          <p>Submit completed form and required documents to the admissions office.</p>
+        </div>
+        <div class="step">
+          <h3>Step 3: Entrance Exam</h3>
+          <p>Sit for the entrance examination (Maths, English, General Knowledge). Dates: Announced annually.</p>
+        </div>
+        <div class="step">
+          <h3>Step 4: Interview & Acceptance</h3>
+          <p>Successful candidates attend an oral interview. Offers sent via email/SMS. Pay acceptance fee to secure spot.</p>
+        </div>
+      </div>
+      
+      <p>Deadlines: Applications close for September intake. Limited spots available.</p>
+      
+      <a href="login.html" class="btn">Apply Online via Portal</a>
+    </div>
+  </section>
+
+  <footer>
+    <p></p>
+  </footer>
+
+</body>
+</html>a.active
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - St. Patrick's Secondary School</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI', sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover, nav a.active { color:#ffd700; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h2 { text-align:center; font-size:3rem; color:#003366; margin-bottom:2rem; }
+    .content { max-width:900px; margin:0 auto; font-size:1.2rem; }
+    .content p { margin-bottom:1.5rem; }
+    .contact-info { margin:2rem 0; padding:1.5rem; background:white; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .contact-info h3 { color:#004080; margin-bottom:1rem; }
+    form { margin-top:3rem; }
+    .form-group { margin-bottom:1.8rem; }
+    label { display:block; margin-bottom:0.6rem; font-weight:500; color:#003366; }
+    input, textarea { width:100%; padding:14px; border:1px solid #ccc; border-radius:8px; font-size:1rem; transition:border 0.3s; }
+    input:focus, textarea:focus { border-color:#004080; outline:none; box-shadow:0 0 0 3px rgba(0,51,102,0.1); }
+    .btn-submit { width:100%; background:#ffd700; color:#003366; border:none; padding:15px; border-radius:50px; font-weight:bold; font-size:1.1rem; cursor:pointer; transition:all 0.3s; }
+    .btn-submit:hover { background:#ffeb3b; transform:translateY(-3px); }
+    footer { background:#003366; color:white; text-align:center; padding:2rem 5%; }
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1></h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Contact Us</h2>
+    
+    <div class="content">
+      <p>Get in touch for inquiries, admissions, or any other information.</p>
+      
+      <div class="contact-info">
+        <h3>Main Contact</h3>
+        <p>Rev. Obinna Eric Uroko (Admin): 09138138820</p>
+        <p>Email: kingsonmarvel54@gmail.com</p>
+      </div>
+      
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" required placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="Your email">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="6" required placeholder="Your message"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p></p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      if (form.checkValidity()) {
+        alert('Message sent! (Demo - connect to real backend later)');
+      }
+    });
+  </script>
+
+</body>
+</html>09138138820</p>kingsonmarvel54@gmail.com 
+.story h3 {
+  font-size: 1.6rem;
+  color: #003366;
+  margin-bottom: 1.2rem;
+}.story p {
+  font-style: italic;
+  color: #444;
+  line-height: 1.8;
+}```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - St. Patrick's Secondary School</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI', sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; }
+    nav a:hover { color:#ffd700; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h2 { text-align:center; font-size:3rem; color:#003366; margin-bottom:2rem; }
+    .content { max-width:900px; margin:0 auto; font-size:1.2rem; }
+    .content p { margin-bottom:1.5rem; }
+    .motto { font-size:1.8rem; font-style:italic; color:#004080; text-align:center; margin:2rem 0; }
+    .story { margin:3rem 0; padding:2rem; background:white; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); font-style:italic; }
+    footer { background:#003366; color:white; text-align:center; padding:2rem 5%; }
+    @media (max-width:768px) {
+      nav ul { flex-direction:column; gap:1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>St. Patrick's Sec. School</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>About Our School</h2>
+    <div class="motto">Scientia, Sanctitas, Bona Vita<br/>Knowledge • Holiness • Good Life</div>
+    
+    <div class="content">
+      <p>St. Patrick's Secondary School is a pioneer Catholic institution established in 1999 under the Diocese of Nsukka. We are dedicated to academic excellence, moral discipline, and holistic student development.</p>
+      
+      <div class="story">
+        <h3>Our Journey: A True Tale of Resilience</h3>
+        <p>In the heart of a bustling town, St. Patrick's began as a small dream in 1999, with just a handful of classrooms and eager minds. It has not been easy for St. Patrick's—storms of financial struggles, teacher shortages, and rapid changes in education tested its foundations. Yet, through unwavering faith and community support, 25 years of building have passed. From modest beginnings, we've grown labs, libraries, and digital classrooms. Now, as we celebrate this milestone, St. Patrick's is heading towards its peak: a beacon of innovation with smart tech, global partnerships, and students who lead with knowledge and holiness. The future shines bright, promising even greater heights!</p>
+      </div>
+      
+      <p>Guided by our motto, we focus on:</p>
+      <ul style="padding-left:2rem; margin:1.5rem 0; font-size:1.2rem;">
+        <li>Academic excellence</li>
+        <li>Moral and spiritual formation</li>
+        <li>Discipline and character building</li>
+        <li>Modern digital learning</li>
+      </ul>
+      
+      <p>Join us in this legacy of shaping futures.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; St. Patrick's Secondary School</p>
+  </footer>
+
+</body>
+</html>
+```<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - St. Patrick's Secondary School</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI', sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover, nav a.active { color:#ffd700; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h2 { text-align:center; font-size:3rem; color:#003366; margin-bottom:2rem; }
+    .content { max-width:900px; margin:0 auto; font-size:1.2rem; }
+    .content p { margin-bottom:1.5rem; }
+    .contact-info { margin:2rem 0; padding:1.5rem; background:white; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .contact-info h3 { color:#004080; margin-bottom:1rem; }
+    form { margin-top:3rem; }
+    .form-group { margin-bottom:1.8rem; }
+    label { display:block; margin-bottom:0.6rem; font-weight:500; color:#003366; }
+    input, textarea { width:100%; padding:14px; border:1px solid #ccc; border-radius:8px; font-size:1rem; transition:border 0.3s; }
+    input:focus, textarea:focus { border-color:#004080; outline:none; box-shadow:0 0 0 3px rgba(0,51,102,0.1); }
+    .btn-submit { width:100%; background:#ffd700; color:#003366; border:none; padding:15px; border-radius:50px; font-weight:bold; font-size:1.1rem; cursor:pointer; transition:all 0.3s; }
+    .btn-submit:hover { background:#ffeb3b; transform:translateY(-3px); }
+    footer { background:#003366; color:white; text-align:center; padding:2rem 5%; }
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>St. Patrick's Sec. School</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Contact Us</h2>
+    
+    <div class="content">
+      <p>Get in touch for inquiries, admissions, or any other information.</p>
+      
+      <div class="contact-info">
+        <h3>Main Contact</h3>
+        <p>Rev. Obinna Eric Uroko (Admin): 09138138820</p>
+        <p>Email: info@stpatricksecschobolloafor.org</p>
+      </div>
+      
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" required placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="Your email">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="6" required placeholder="Your message"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; St. Patrick's Secondary School</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      if (form.checkValidity()) {
+        alert('Message sent! (Demo - connect to real backend later)');
+      }
+    });
+  </script>
+
+</body>
+</html>09138138820</p><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - St. Patrick's Secondary School</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI', sans-serif; line-height:1.7; color:#333; background:#f8f9fa; }
+    header { background: linear-gradient(to right, #003366, #004080); color:white; padding:1.2rem 5%; position:sticky; top:0; z-index:100; box-shadow:0 3px 12px rgba(0,0,0,0.15); }
+    .header-container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; }
+    .logo h1 { font-size:2rem; margin:0; }
+    nav ul { display:flex; list-style:none; gap:2.2rem; }
+    nav a { color:white; text-decoration:none; font-weight:500; transition:color 0.3s ease; }
+    nav a:hover, nav a.active { color:#ffd700; }
+    section { padding:90px 5%; max-width:1200px; margin:0 auto; }
+    h2 { text-align:center; font-size:3rem; color:#003366; margin-bottom:2rem; }
+    .content { max-width:900px; margin:0 auto; font-size:1.2rem; }
+    .content p { margin-bottom:1.5rem; }
+    .contact-info { margin:2rem 0; padding:1.5rem; background:white; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .contact-info h3 { color:#004080; margin-bottom:1rem; }
+    form { margin-top:3rem; }
+    .form-group { margin-bottom:1.8rem; }
+    label { display:block; margin-bottom:0.6rem; font-weight:500; color:#003366; }
+    input, textarea { width:100%; padding:14px; border:1px solid #ccc; border-radius:8px; font-size:1rem; transition:border 0.3s; }
+    input:focus, textarea:focus { border-color:#004080; outline:none; box-shadow:0 0 0 3px rgba(0,51,102,0.1); }
+    .btn-submit { width:100%; background:#ffd700; color:#003366; border:none; padding:15px; border-radius:50px; font-weight:bold; font-size:1.1rem; cursor:pointer; transition:all 0.3s; }
+    .btn-submit:hover { background:#ffeb3b; transform:translateY(-3px); }
+    footer { background:#003366; color:white; text-align:center; padding:2rem 5%; }
+    @media (max-width:768px) {
+      .header-container { flex-direction:column; gap:1rem; }
+      nav ul { flex-direction:column; gap:1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div></div></h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="login.html">Login Portal</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Contact Us</h2>
+    
+    <div class="content">
+      <p>Get in touch for inquiries, admissions, or any other information.</p>
+      
+      <div class="contact-info">
+        <h3>Main Contact</h3>
+        <p>Rev. Obinna Eric Uroko (Admin): 09138138820</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School</title>
+  <style>
+    :root {
+      --primary: #001f3f;      /* Navy blue */
+      --accent: #007bff;       /* Bright blue */
+      --gold: #ffc107;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --gray: #6c757d;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background: var(--light);
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #003366);
+      color: white;
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo h1 { font-size: 1.9rem; margin: 0; }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.8rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--gold); }
+
+    main { max-width: 1200px; margin: 0 auto; padding: 2rem 5%; }
+    section {
+      padding: 5rem 0;
+      scroll-margin-top: 80px;
+    }
+    h2 {
+      text-align: center;
+      color: var(--primary);
+      margin-bottom: 2rem;
+      font-size: 2.8rem;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--primary);
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    /* Hero */
+    #home {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1600x700/001f3f/ffffff?text=School+Campus') center/cover;
+      color: white;
+      text-align: center;
+      padding: 12rem 5% 8rem;
+    }
+    #home h2 { font-size: 3.5rem; margin-bottom: 1rem; }
+    #home .motto { font-size: 1.6rem; font-style: italic; margin-bottom: 2rem; }
+
+    /* Timetable & Calendar */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+    }
+    th, td {
+      border: 1px solid #dee2e6;
+      padding: 0.9rem;
+      text-align: center;
+    }
+    th { background: var(--primary); color: white; }
+
+    /* Login form improvements */
+    #login .form-group { margin-bottom: 1.6rem; }
+    #login label { display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--primary); }
+    #login input, #login select {
+      width: 100%;
+      padding: 0.9rem;
+      border: 1px solid #ced4da;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    #login input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(0,123,255,0.15); }
+    .password-wrapper { position: relative; }
+    .toggle-password {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: var(--gray);
+    }
+    .form-check { margin: 1rem 0; }
+    .extra-links { text-align: center; margin-top: 1.5rem; }
+    .extra-links a { color: var(--accent); text-decoration: none; }
+    .extra-links a:hover { text-decoration: underline; }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      nav ul { flex-wrap: wrap; justify-content: center; gap: 1rem; }
+      #home h2 { font-size: 2.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo"><h1>St. Patrick's Sec. School</h1></div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#login">Login</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <h2>Welcome to St. Patrick's Secondary School</h2>
+      <div class="motto">Scientia, Sanctitas, Bona Vita<br>Knowledge • Holiness • Good Life</div>
+      <p>Pioneer Catholic education since 1999 — nurturing disciplined, faith-filled leaders.</p>
+      <a href="#about" class="btn">Discover Our Story</a>
+    </section>
+
+    <section id="about">
+      <h2>About Our School</h2>
+      <div class="card">
+        <p>St. Patrick's is a Catholic secondary school founded in 1999 under the Diocese of Nsukka. We emphasize academic rigor, moral formation, discipline, and modern digital learning.</p>
+        <div class="story">
+          <h3>Our Journey</h3>
+          <p>It has not been easy for St. Patrick's. The early years brought financial challenges, limited resources, and the demands of building from scratch. Yet, through faith, dedication, and community support, 25 years of steady building have passed. Today we stand stronger — with improved facilities, digital classrooms, and outstanding student outcomes. We are now heading towards our peak: becoming a leading model of holistic Catholic education in the region, with expanded programs, technology integration, and graduates who excel in character and achievement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions">
+      <h2>Admissions</h2>
+      <div class="card">
+        <p>We welcome applications for JS1 to SS3 and transfers. Requirements include application form, birth certificate, previous reports, photos, medical certificate, passports and entrance exam/interview for new entrants.</p>
+        <h3>Process Overview</h3>
+        <ol>b
+          <li>Obtain & complete form</li>
+          <li>Submit documents</li>
+          <li>Sit entrance exam</li>
+          <li>Interview & acceptance</li>
+        </ol>
+      
+    <section id="timetable">
+      <h2>Daily School Timetable (Sample)</h2>
+      <div class="card">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Activity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>7:00 – 7:30 am</td><td>Assembly / Morning Devotion</td></tr>
+            <tr><td>7:20
+            – 8:00 am</td><td>Registration & General Clean-up</td></tr>
+            <tr><td>8:00 – 8:10 am</td><td>1st Lesson</td></tr>
+            <tr><td>8:40 – 9:20 am</td><td>2nd Lesson</td></tr>
+            <tr><td>9:20 – 10:00 am</td><td> 3rd lesson</td></tr>
+            <tr><td>10:00 – 10:40 am</td><td>4th Lesson</td></tr>
+            <tr><td>10:40 – 11:20 pm</td><td>First break </td></tr>
+            <tr><td>11:20 – 11:50 pm</td><td> Angelus Prayer</td></tr>
+            <tr><td>12:00 pm</td><td>5th Lesson</td></tr>
+            <tr><td>2:00 – 3:00 pm</td><td>6th Lesson / Clubs / Sports</td></tr>
+            <tr><td>3:00 pm</td><td>Closing / Dismissal</td></tr>
+          </tbody>
+        </table>
+        <p>Note: Timetable may vary by class/day. Special subjects (e.g. lab, ICT) replace regular periods as scheduled.</p>
+      </div>
+    </section>
+
+    <section id="events">
+      <h2>Upcoming Events Calendar</h2>
+      <div class="card">
+        <ul style="list-style:none; padding:0;">
+          <li><strong>March 15, 2026</strong> — Inter-House Sports Competition</li>
+          <li><strong>March 28, 2026</strong> — Mid-Term Break Begins</li>
+          <li><strong>April 5–13, 2026</strong> — Easter Holidays</li>
+          <li><strong>May 1, 2026</strong> — Workers' Day (ST. PATRICK'S SEC SCH. O/A)</li>
+          <li><strong>May 10, 2026</strong> — PTA General Meeting</li>
+          <li><strong>June 2026</strong> — End-of-Term Examinations</li>
+        </ul>
+        <p>Check portal for updates and exact dates.</p>
+      </div>
+    </section>
+
+    <section id="login">
+      <h2>Login Portal</h2>
+      <div class="card" style="max-width:480px; margin:0 auto;">
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="role">Login As</label>
+            <select id="role" required>
+              <option value="">Select Role</option>
+              <option value="student">Student</option>
+              <option value="parent">Parent</option>
+              <option value="teacher">Teacher</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="username">Username / Reg. No.</label>
+            <input type="text" id="username" required placeholder="e.g. student123">
+          </div>
+          <div class="form-group password-wrapper">
+            <label for="password">Password</label>
+            <input type="password" id="password" required placeholder="Enter password">
+            <span class="toggle-password" onclick="togglePassword()">👁️</span>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="remember">
+            <label for="remember">Remember me</label>
+          </div>
+          <button type="submit" class="btn" style="width:100%;">Login</button>
+          <div class="extra-links">
+            <a href="#">Forgot Password?</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <p>&copy; St. Patrick's Secondary School</p>
+  </footer>
+
+  <script>
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Password toggle
+    function togglePassword() {
+      const pass = document.getElementById('password');
+      pass.type = pass.type === 'password' ? 'text' : 'password';
+    }
+
+    // Login form demo
+    document.getElementById('loginForm').addEventListener('submit', e => {
+      e.preventDefault();
+      if (e.target.checkValidity()) {
+        alert('Login successful! (Demo mode)');
+      }
+    });
+  </script>
+
+</body>
+</html>09138138820pass.type
+body.dark-mode { --light: #121212; --dark: #e0e0e0; background: var(--light); color: var(--dark); }
+body.dark-mode .card { background: #1e1e1e; }
+body.dark-mode table th { background: #333; }121212function toggleDarkMode() {
+  document.body.classList.toggle('dark-mode');
+}<button onclick="toggleDarkMode()" aria-label="Toggle dark mode" style="background:none; border:none; color:white; font-size:1.5rem; cursor:pointer;">🌙</button><p>&copy; St. Patrick's Secondary School</p>
+<div style="margin-top:1rem;">
+  <a href="https://facebook.com/stpatricksschool" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a> |
+  <a href="https://twitter.com/stpatricksschool" target="_blank" rel="noopener" aria-label="Twitter">Twitter</a> |
+  <a href="https://instagram.com/stpatricksschool" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+</div>https://facebook.com/stpatricksschoolhttps://instagram.com/stpatricksschoolhttps://twitter.com/stpatricksschooldocument.getElementById('siteSearch').addEventListener('input', function(e) {
+  const query = e.target.value.toLowerCase();
+  document.querySelectorAll('section').forEach(sec => {
+    const text = sec.textContent.toLowerCase();
+    sec.style.display = text.includes(query) ? 'block' : 'none';
+  });
+});sec.style.display
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School</title>
+  <style>
+    :root {
+      --primary: #001f3f;
+      --accent: #007bff;
+      --gold: #ffc107;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --gray: #6c757d;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background: var(--light);
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #003366);
+      color: white;
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo h1 { font-size: 1.9rem; margin: 0; }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.8rem;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background: var(--primary);
+      padding: 1rem 0;
+      transition: max-height 0.3s ease-in-out;
+      max-height: 0;
+      overflow: hidden;
+    }
+    nav ul.active { max-height: 500px; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      padding: 0.5rem 5%;
+      display: block;
+    }
+    nav a:hover { color: var(--gold); }
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      font-size: 1.8rem;
+    }
+
+    main { max-width: 1200px; margin: 0 auto; padding: 2rem 5%; }
+    section { padding: 5rem 0; scroll-margin-top: 80px; }
+    h2 { text-align: center; color: var(--primary); margin-bottom: 2rem; font-size: 2.8rem; }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--primary);
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    /* Hero */
+    #home {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1600x700/001f3f/ffffff?text=School+Campus') center/cover;
+      color: white;
+      text-align: center;
+      padding: 12rem 5% 8rem;
+    }
+    #home h2 { font-size: 3.5rem; margin-bottom: 1rem; }
+    #home .motto { font-size: 1.6rem; font-style: italic; margin-bottom: 2rem; }
+
+    /* Login improvements + logged-in state */
+    #login .card { max-width: 480px; margin: 0 auto; }
+    .form-group { margin-bottom: 1.6rem; }
+    label { display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--primary); }
+    input, select {
+      width: 100%;
+      padding: 0.9rem;
+      border: 1px solid #ced4da;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(0,123,255,0.15); }
+    .password-wrapper { position: relative; }
+    .toggle-password {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: var(--gray);
+    }
+    .form-check { margin: 1rem 0; }
+    .extra-links { text-align: center; margin-top: 1.5rem; }
+    .extra-links a { color: var(--accent); text-decoration: none; }
+    .extra-links a:hover { text-decoration: underline; }
+
+    /* Logged-in dashboard */
+    #loggedInDashboard {
+      display: none;
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    #loggedInDashboard h3 { color: var(--primary); margin-bottom: 1rem; }
+    #logoutBtn {
+      background: #dc3545;
+      color: white;
+    }
+    #logoutBtn:hover { background: #c82333; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+    }
+    th, td {
+      border: 1px solid #dee2e6;
+      padding: 0.9rem;
+      text-align: center;
+    }
+    th { background: var(--primary); color: white; }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      .hamburger { display: block; }
+      nav ul { display: none; }
+      nav ul.active { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo"><h1>St. Patrick's Sec. School</h1></div>
+      <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu">☰</div>
+      <nav aria-label="Main navigation">
+        <ul id="navList">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#login" id="loginNavLink">Login</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <h2>Welcome to St. Patrick's Secondary School</h2>
+      <div class="motto">Scientia, Sanctitas, Bona Vita<br>Knowledge • Holiness • Good Life</div>
+      <p>Pioneer Catholic education since 1999 — nurturing disciplined, faith-filled leaders.</p>
+      <a href="#about" class="btn">Discover Our Story</a>
+    </section>
+
+    <section id="about">
+      <h2>About Our School</h2>
+      <div class="card">
+        <p>St. Patrick's is a Catholic secondary school founded in 1999 under the Diocese of Nsukka. We emphasize academic rigor, moral formation, discipline, and modern digital learning.</p>
+        <div class="story">
+          <h3>Our Journey</h3>
+          <p>It has not been easy for St. Patrick's. The early years brought financial challenges, limited resources, and the demands of building from scratch. Yet, through faith, dedication, and community support, 25 years of steady building have passed. Today we stand stronger — with improved facilities, digital classrooms, and outstanding student outcomes. We are now heading towards our peak: becoming a leading model of holistic Catholic education in the region, with expanded programs, technology integration, and graduates who excel in character and achievement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions">
+      <h2>Admissions</h2>
+      <div class="card">
+        <p>We welcome applications for JS1 and transfers. Requirements include application form, birth certificate, previous reports, photos, medical certificate, and entrance exam/interview for new entrants.</p>
+        <h3>Process Overview</h3>
+        <ol>
+          <li>Obtain & complete form</li>
+          <li>Submit documents</li>
+          <li>Sit entrance exam</li>
+          <li>Interview & acceptance</li>
+        </ol>
+        <a href="#login" class="btn">Apply / Login to Portal</a>
+      </div>
+    </section>
+
+    <section id="timetable">
+      <h2>Daily School Timetable (Sample)</h2>
+      <div class="card">
+        <table>
+          <thead><tr><th>Time</th><th>Activity</th></tr></thead>
+          <tbody>
+            <tr><td>7:00 – 7:30 am</td><td>Assembly / Morning Devotion</td></tr>
+            <tr><td>7:30 – 8:00 am</td><td>Registration & General Clean-up</td></tr>
+            <tr><td>8:00 – 9:00 am</td><td>1st Lesson</td></tr>
+            <tr><td>9:00 – 10:00 am</td><td>2nd Lesson</td></tr>
+            <tr><td>10:00 – 10:15 am</td><td>Short Break</td></tr>
+            <tr><td>10:15 – 11:15 am</td><td>3rd Lesson</td></tr>
+            <tr><td>11:15 – 12:15 pm</td><td>4th Lesson</td></tr>
+            <tr><td>12:15 – 1:00 pm</td><td>Lunch / Prayer</td></tr>
+            <tr><td>1:00 – 2:00 pm</td><td>5th Lesson</td></tr>
+            <tr><td>2:00 – 3:00 pm</td><td>6th Lesson / Clubs / Sports</td></tr>
+            <tr><td>3:00 pm</td><td>Closing / Dismissal</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="events">
+      <h2>Upcoming Events Calendar</h2>
+      <div class="card">
+        <ul style="list-style:none; padding:0;">
+          <li><strong>March 15, 2026</strong> — Inter-House Sports Competition</li>
+          <li><strong>March 28, 2026</strong> — Mid-Term Break Begins</li>
+          <li><strong>April 5–13, 2026</strong> — Easter Holidays</li>
+          <li><strong>May 1, 2026</strong> — Workers' Day (No School)</li>
+          <li><strong>May 10, 2026</strong> — PTA General Meeting</li>
+          <li><strong>June 2026</strong> — End-of-Term Examinations</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LOGIN SECTION - NOW FULLY WORKING WITH LOGIN + LOGOUT -->
+    <section id="login">
+      <h2>Login Portal</h2>
+      
+      <!-- Login Form -->
+      <div class="card" id="loginFormContainer">
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="role">Login As</label>
+            <select id="role" required>
+              <option value="">Select Role</option>
+              <option value="student">Student</option>
+              <option value="parent">Parent</option>
+              <option value="teacher">Teacher</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School</title>
+  <style>
+    :root {
+      --primary: #001f3f;
+      --accent: #007bff;
+      --gold: #ffc107;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --gray: #6c757d;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background: var(--light);
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #003366);
+      color: white;
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo h1 { font-size: 1.9rem; margin: 0; }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.8rem;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background: var(--primary);
+      padding: 1rem 0;
+      transition: max-height 0.3s ease-in-out;
+      max-height: 0;
+      overflow: hidden;
+    }
+    nav ul.active { max-height: 500px; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      padding: 0.5rem 5%;
+      display: block;
+    }
+    nav a:hover { color: var(--gold); }
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      font-size: 1.8rem;
+    }
+
+    main { max-width: 1200px; margin: 0 auto; padding: 2rem 5%; }
+    section { padding: 5rem 0; scroll-margin-top: 80px; }
+    h2 { text-align: center; color: var(--primary); margin-bottom: 2rem; font-size: 2.8rem; }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--primary);
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    /* Hero */
+    #home {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1600x700/001f3f/ffffff?text=School+Campus') center/cover;
+      color: white;
+      text-align: center;
+      padding: 12rem 5% 8rem;
+    }
+    #home h2 { font-size: 3.5rem; margin-bottom: 1rem; }
+    #home .motto { font-size: 1.6rem; font-style: italic; margin-bottom: 2rem; }
+
+    /* Login improvements + logged-in state */
+    #login .card { max-width: 480px; margin: 0 auto; }
+    .form-group { margin-bottom: 1.6rem; }
+    label { display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--primary); }
+    input, select {
+      width: 100%;
+      padding: 0.9rem;
+      border: 1px solid #ced4da;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(0,123,255,0.15); }
+    .password-wrapper { position: relative; }
+    .toggle-password {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: var(--gray);
+    }
+    .form-check { margin: 1rem 0; }
+    .extra-links { text-align: center; margin-top: 1.5rem; }
+    .extra-links a { color: var(--accent); text-decoration: none; }
+    .extra-links a:hover { text-decoration: underline; }
+
+    /* Logged-in dashboard */
+    #loggedInDashboard {
+      display: none;
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    #loggedInDashboard h3 { color: var(--primary); margin-bottom: 1rem; }
+    #logoutBtn {
+      background: #dc3545;
+      color: white;
+    }
+    #logoutBtn:hover { background: #c82333; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+    }
+    th, td {
+      border: 1px solid #dee2e6;
+      padding: 0.9rem;
+      text-align: center;
+    }
+    th { background: var(--primary); color: white; }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      .hamburger { display: block; }
+      nav ul { display: none; }
+      nav ul.active { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo"><h1>St. Patrick's Sec. School</h1></div>
+      <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu">☰</div>
+      <nav aria-label="Main navigation">
+        <ul id="navList">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#login" id="loginNavLink">Login</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <h2>Welcome to St. Patrick's Secondary School</h2>
+      <div class="motto">Scientia, Sanctitas, Bona Vita<br>Knowledge • Holiness • Good Life</div>
+      <p>Pioneer Catholic education since 1999 — nurturing disciplined, faith-filled leaders.</p>
+      <a href="#about" class="btn">Discover Our Story</a>
+    </section>
+
+    <section id="about">
+      <h2>About Our School</h2>
+      <div class="card">
+        <p>St. Patrick's is a Catholic secondary school founded in 1999 under the Diocese of Nsukka. We emphasize academic rigor, moral formation, discipline, and modern digital learning.</p>
+        <div class="story">
+          <h3>Our Journey</h3>
+          <p>It has not been easy for St. Patrick's. The early years brought financial challenges, limited resources, and the demands of building from scratch. Yet, through faith, dedication, and community support, 25 years of steady building have passed. Today we stand stronger — with improved facilities, digital classrooms, and outstanding student outcomes. We are now heading towards our peak: becoming a leading model of holistic Catholic education in the region, with expanded programs, technology integration, and graduates who excel in character and achievement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions">
+      <h2>Admissions</h2>
+      <div class="card">
+        <p>We welcome applications for JS1 and transfers. Requirements include application form, birth certificate, previous reports, photos, medical certificate, and entrance exam/interview for new entrants.</p>
+        <h3>Process Overview</h3>
+        <ol>
+          <li>Obtain & complete form</li>
+          <li>Submit documents</li>
+          <li>Sit entrance exam</li>
+          <li>Interview & acceptance</li>
+        </ol>
+        <a href="#login" class="btn">Apply / Login to Portal</a>
+      </div>
+    </section>
+
+    <section id="timetable">
+      <h2>Daily School Timetable (Sample)</h2>
+      <div class="card">
+        <table>
+          <thead><tr><th>Time</th><th>Activity</th></tr></thead>
+          <tbody>
+            <tr><td>7:00 – 7:30 am</td><td>Assembly / Morning Devotion</td></tr>
+            <tr><td>7:30 – 8:00 am</td><td>Registration & General Clean-up</td></tr>
+            <tr><td>8:00 – 9:00 am</td><td>1st Lesson</td></tr>
+            <tr><td>9:00 – 10:00 am</td><td>2nd Lesson</td></tr>
+            <tr><td>10:00 – 10:15 am</td><td>Short Break</td></tr>
+            <tr><td>10:15 – 11:15 am</td><td>3rd Lesson</td></tr>
+            <tr><td>11:15 – 12:15 pm</td><td>4th Lesson</td></tr>
+            <tr><td>12:15 – 1:00 pm</td><td>Lunch / Prayer</td></tr>
+            <tr><td>1:00 – 2:00 pm</td><td>5th Lesson</td></tr>
+            <tr><td>2:00 – 3:00 pm</td><td>6th Lesson / Clubs / Sports</td></tr>
+            <tr><td>3:00 pm</td><td>Closing / Dismissal</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="events">
+      <h2>Upcoming Events Calendar</h2>
+      <div class="card">
+        <ul style="list-style:none; padding:0;">
+          <li><strong>March 15, 2026</strong> — Inter-House Sports Competition</li>
+          <li><strong>March 28, 2026</strong> — Mid-Term Break Begins</li>
+          <li><strong>April 5–13, 2026</strong> — Easter Holidays</li>
+          <li><strong>May 1, 2026</strong> — Workers' Day (No School)</li>
+          <li><strong>May 10, 2026</strong> — PTA General Meeting</li>
+          <li><strong>June 2026</strong> — End-of-Term Examinations</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LOGIN SECTION - NOW FULLY WORKING WITH LOGIN + LOGOUT -->
+    <section id="login">
+      <h2>Login Portal</h2>
+      
+      <!-- Login Form -->
+      <div class="card" id="loginFormContainer">
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="role">Login As</label>
+            <select id="role" required>
+              <option value="">Select Role</option>
+              <option value="student">Student</option>
+              <option value="parent">Parent</option>
+              <option value="teacher">Teacher</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="username">Username / Reg. No.</label>
+            <input type="text" id="username" required placeholder="e.g. student123">
+          </div>
+          <div class="form-group password-wrapper">
+            <label for="password">Password</label>
+            <input type="password" id="password" required placeholder="Enter password">
+            <span class="toggle-password" onclick="togglePassword()">👁️</span>
+          </div>
+          <button type="submit" class="btn" style="width:100%;">Login</button>
+        </form>
+      </div>
+
+      <!-- SUCCESS DASHBOARD (shown after login) -->
+      <div class="card" id="loggedInDashboard">
+        <h3 id="welcomeText">Welcome back!</h3>
+        <p style="margin:1.5rem 0;">You are now logged in as <strong id="userRole"></strong></p>
+        <button id="logoutBtn" class="btn" onclick="logout()">Logout</button>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <div class="card">
+        <p>Rev. Obinna Eric Uroko (Admin): 09138138820</p>
+        <p>Email: info@stpatricksecschobolloafor.org</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; St. Patrick's Secondary School</p>
+  </footer>
+
+  <script>
+    // Hamburger menu
+    function toggleMenu() {
+      document.getElementById('navList').classList.toggle('active');
+    }
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+        if (window.innerWidth <= 768) toggleMenu();
+      });
+    });
+
+    // Password toggle
+    function togglePassword() {
+      const pass = document.getElementById('password');
+      pass.type = pass.type === 'password' ? 'text' : 'password';
+    }
+
+    // Demo credentials (perfect working login)
+    const demoUsers = {
+      student: { username: "student123", password: "pass123" },
+      parent: { username: "parent001", password: "pass456" },
+      teacher: { username: "teacher789", password: "pass789" },
+      admin: { username: "admin", password: "adminpass" }
+    };
+
+    // Handle login
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const role = document.getElementById('role').value;
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value.trim();
+
+      if (!role) {
+        alert("Please select a role");
+        return;
+      }
+
+      const correct = demoUsers[role];
+      if (correct && username === correct.username && password === correct.password) {
+        // SUCCESS - hide form, show dashboard
+        document.getElementById('loginFormContainer').style.display = "none";
+        document.getElementById('loggedInDashboard').style.display = "block";
+        
+        document.getElementById('welcomeText').textContent = `Welcome, ${username}!`;
+        document.getElementById('userRole').textContent = role.toUpperCase();
+        
+        // Change nav link text
+        document.getElementById('loginNavLink').textContent = "Dashboard";
+        
+        alert(`✅ Login successful! Welcome ${role.toUpperCase()}`);
+      } else {
+        alert("❌ Invalid username or password. Try the demo credentials below:\n\nStudent: student123 / pass123\nParent: parent001 / pass456\nTeacher: teacher789 / pass789\nAdmin: admin / adminpass");
+      }
+    });
+
+    // Logout function
+    window.logout = function() {
+      // Reset everything
+      document.getElementById('loginFormContainer').style.display = "block";
+      document.getElementById('loggedInDashboard').style.display = "none";
+      document.getElementById('loginForm').reset();
+      
+      document.getElementById('loginNavLink').textContent = "Login";
+      
+      alert("👋 You have been logged out successfully.");
+    };
+
+    // Auto-check if already logged in (persists even after refresh)
+    window.onload = function() {
+      // For demo, we don't persist across refreshes here, but you can add localStorage later if you want
+    };
+  </script>
+
+</body>
+</html>pass.typewindow.logoutwindow.onloadcorrect.username<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School - Home</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #212529;
+    }
+    header {
+      background: linear-gradient(135deg, #001f3f, #003366);
+      color: white;
+      padding: 1.2rem 5%;
+      text-align: center;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 5%;
+    }
+    h1, h2 { color: #001f3f; }
+    .btn {
+      display: inline-block;
+      background: #ffc107;
+      color: #001f3f;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 1.5rem 0;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>St. Patrick's Secondary School</h1>
+    <p>Knowledge • Holiness • Good Life</p>
+  </header>
+
+  <div class="container">
+    <h2>Welcome to the Homepage</h2>
+    <p>This is your main page. You can add whatever content you already have here.</p>
+
+    <!-- This is the button that opens page 2 -->
+    <a href="about.html" class="btn">Go to About Page (Page 2)</a>
+
+    <p style="margin-top: 3rem;">More content can go here...</p>
+  </div>
+
+</body>
+</html> <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School - About</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #212529;
+    }
+    header {
+      background: linear-gradient(135deg, #001f3f, #003366);
+      color: white;
+      padding: 1.2rem 5%;
+      text-align: center;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 5%;
+    }
+    h1, h2 { color: #001f3f; }
+    .btn {
+      display: inline-block;
+      background: #ffc107;
+      color: #001f3f;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 1.5rem 0;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>St. Patrick's Secondary School</h1>
+    <p>Knowledge • Holiness • Good Life</p>
+  </header>
+
+  <div class="container">
+    <h2>About Us (Page 2)</h2>
+    <p>This is your second page. You can put the school history, motto explanation, journey story, or any other content here.</p>
+
+    <!-- Button to go back to homepage -->
+    <a href="index.html" class="btn">Back to Home</a>
+
+    <p style="margin-top: 2rem;">
+      Example content:<br>
+      Founded in 1999... It has not been easy, but after 25 years we are heading towards our peak...
+    </p>
+  </div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School - About</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #212529;
+    }
+    header {
+      background: linear-gradient(135deg, #001f3f, #003366);
+      color: white;
+      padding: 1.2rem 5%;
+      text-align: center;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 5%;
+    }
+    h1, h2 { color: #001f3f; }
+    .btn {
+      display: inline-block;
+      background: #ffc107;
+      color: #001f3f;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 1.5rem 0;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>St. Patrick's Secondary School</h1>
+    <p>Knowledge • Holiness • Good Life</p>
+  </header>
+
+  <div class="container">
+
+    <p style="margin-top: 2rem;">
+      Example content:<br>
+      Founded in 1999... It has not been easy, but after 25 years we are heading towards our peak...
+    </p>
+  </div>
+
+</body>
+</html><!-- Replace your old button with this one -->
+<a href="about.html" class="btn">Go to About Page (Page 2)</a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>St. Patrick's Secondary School</title>
+  <style>
+    :root {
+      --blue: #001f3f;
+      --gold: #ffc107;
+      --light: #f8f9fa;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--light);
+      color: #212529;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--blue), #003366);
+      color: white;
+      padding: 1.5rem 5%;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    .logo h1 { font-size: 2.2rem; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 2rem 5%; }
+    h2 { font-size: 2.8rem; color: var(--blue); text-align: center; margin-bottom: 1.5rem; }
+    .hero {
+      background: linear-gradient(rgba(0,31,63,0.7), rgba(0,31,63,0.7)), #001f3f;
+      color: white;
+      padding: 6rem 5%;
+      text-align: center;
+      border-radius: 12px;
+      margin-bottom: 3rem;
+    }
+    .hero p { font-size: 1.3rem; max-width: 700px; margin: 0 auto 2rem; }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--blue);
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffca2c;
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(255,193,7,0.3);
+    }
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo"><h1>St. Patrick's Secondary School</h1></div>
+  </header>
+
+  <div class="container">
+    <div class="hero">
+      <h2>Welcome to St. Patrick's</h2>
+      <p>Scientia, Sanctitas, Bona Vita<br>Knowledge • Holiness • Good Life</p>
+      <a href="about.html" class="btn">Login to Portal</a>
+    </div>
+
+    <div class="card">
+      <h2>About Our School</h2>
+      <p>Pioneer Catholic school in Obollo-Afor since 1999. We are committed to academic excellence, discipline, and moral formation.</p>
+    </div>
+  </div>
+
+</body>
+</html>
